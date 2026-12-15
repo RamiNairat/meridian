@@ -1,0 +1,7 @@
+days eligible WAPE bias
+21 80 57.48% +1.74%
+28 78 57.52% +2.41%
+35 13 60.95% +6.42%
+optimizer minus comparator in CAD: min max lower95 upper95
+greedy -187.6 157.96 -10.06 7.63
+cover -130.4 601.36 72.68 141.61

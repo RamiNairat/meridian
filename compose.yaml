@@ -1,0 +1,16 @@
+services:
+  meridian:
+    build: .
+    ports:
+      - "127.0.0.1:${MERIDIAN_PORT:-8741}:8741"
+    environment:
+      MERIDIAN_READ_ONLY: "1"
+      MERIDIAN_HOME: /tmp/meridian
+      LOKY_MAX_CPU_COUNT: "${LOKY_MAX_CPU_COUNT:-2}"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,mode=1777,size=512m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+    restart: unless-stopped

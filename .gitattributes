@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+*.cmd text eol=crlf
+
+# Preserve the bytes used by the released design and solver SHA-256 digests.
+experiment.json text eol=crlf
+# The root design has mixed line endings. Preserve its exact bytes on checkout.
+/experiment.json -text !eol
+meridian/policy.py text eol=crlf
+# Historical artifacts must survive checkout and archiving byte for byte.
+/results/** -text !eol
+/BENCHMARKS.md -text !eol
+/RELIABILITY.md -text !eol
+/tests/test_pipeline.py text eol=crlf
+/tests/test_v2.py text eol=crlf

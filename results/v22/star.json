@@ -1,0 +1,27 @@
+{
+  "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+  "rows": 65880,
+  "net_cents": 544077129,
+  "margin_cents": 221797919,
+  "units": 375898,
+  "tables": {
+    "DimDate": 549,
+    "DimStore": 3,
+    "DimProduct": 40,
+    "DimSupplier": 4,
+    "FactSales": 65880,
+    "FactStock": 65880,
+    "FactDelivery": 8587,
+    "FactForecast": 6552
+  },
+  "hashes": {
+    "DimDate": "38302f30044e43597d5be38e7416bfbb28c468863f71dd13be1d6909f4caa3d8",
+    "DimStore": "b69fca452cf9b6859244a0d55c716698176810711ac734ba78acaab57d6be957",
+    "DimProduct": "005e3ac151bc53e056f2c9771a79ae2b25c23332f09d9546ce3088429265c2c4",
+    "DimSupplier": "6c11b6a421635ada4dba76ec841e157dd02c4fcb719801e7aa8e7f602dd0fe5f",
+    "FactSales": "e8c47fabeda8e5dac0834ffbcd685719ab9e1630399c29fbd4e9e74e5dadf40f",
+    "FactStock": "f40fbec7b502a11924fd7ccee0921e4dfa69b3486016e77ded1a21c65d50b15b",
+    "FactDelivery": "3733231a570ef588a1b77990d7472b94add9a4e293850969e59048334b6b41c9",
+    "FactForecast": "29eb7824f9795744432e6670fb4e56c5da45524fd4d29edec4c30cf7148703c2"
+  }
+}

@@ -1,0 +1,862 @@
+[
+  {
+    "start": "2025-07-07",
+    "end": "2025-08-03",
+    "demand": 20349,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2,
+      "premium": 0
+    },
+    "rule": {
+      "starting": 5085,
+      "sold": 11104,
+      "held": 43944,
+      "earned": 6507744,
+      "fill": 0.5456779202909234,
+      "lost": 9245,
+      "spend": 5996672,
+      "ending": 667,
+      "pipeline": 374,
+      "reserve": 216655,
+      "contribution": 6203201,
+      "sensitive": 6115313,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1499374,
+          "status": "rule",
+          "units": 1910
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1499250,
+          "status": "rule",
+          "units": 1584
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499668,
+          "status": "rule",
+          "units": 1792
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1498380,
+          "status": "rule",
+          "units": 1774
+        }
+      ]
+    },
+    "greedy": {
+      "starting": 5085,
+      "sold": 11484,
+      "held": 38047,
+      "earned": 7349547,
+      "fill": 0.5643520566121185,
+      "lost": 8865,
+      "spend": 5997862,
+      "ending": 427,
+      "pipeline": 488,
+      "reserve": 211221,
+      "contribution": 7062232,
+      "sensitive": 6986138,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1499472,
+          "status": "greedy",
+          "units": 1704
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1498852,
+          "status": "greedy",
+          "units": 1904
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499750,
+          "status": "greedy",
+          "units": 1852
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499788,
+          "status": "greedy",
+          "units": 1854
+        }
+      ]
+    },
+    "proportional": {
+      "starting": 5085,
+      "sold": 11450,
+      "held": 33389,
+      "earned": 6732020,
+      "fill": 0.5626812128360116,
+      "lost": 8899,
+      "spend": 5995612,
+      "ending": 143,
+      "pipeline": 470,
+      "reserve": 235695,
+      "contribution": 6429547,
+      "sensitive": 6362769,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1498904,
+          "status": "proportional",
+          "units": 1744
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1499944,
+          "status": "proportional",
+          "units": 1760
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1498394,
+          "status": "proportional",
+          "units": 1730
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1498370,
+          "status": "proportional",
+          "units": 1744
+        }
+      ]
+    },
+    "optimized": {
+      "starting": 5085,
+      "sold": 11463,
+      "held": 38051,
+      "earned": 7350515,
+      "fill": 0.5633200648680525,
+      "lost": 8886,
+      "spend": 5999866,
+      "ending": 434,
+      "pipeline": 484,
+      "reserve": 210969,
+      "contribution": 7063444,
+      "sensitive": 6987342,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1500000,
+          "status": "Optimal",
+          "units": 1704
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1499946,
+          "status": "Optimal",
+          "units": 1902
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499978,
+          "status": "Optimal",
+          "units": 1842
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499942,
+          "status": "Optimal",
+          "units": 1848
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-14",
+    "end": "2025-08-10",
+    "demand": 20231,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2,
+      "premium": 0
+    },
+    "rule": {
+      "starting": 5309,
+      "sold": 11316,
+      "held": 46033,
+      "earned": 6598162,
+      "fill": 0.5593396273046315,
+      "lost": 8915,
+      "spend": 5996974,
+      "ending": 709,
+      "pipeline": 398,
+      "reserve": 216433,
+      "contribution": 6289663,
+      "sensitive": 6197597,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1499008,
+          "status": "rule",
+          "units": 1868
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499300,
+          "status": "rule",
+          "units": 1598
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499684,
+          "status": "rule",
+          "units": 1856
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1498982,
+          "status": "rule",
+          "units": 1792
+        }
+      ]
+    },
+    "greedy": {
+      "starting": 5309,
+      "sold": 11786,
+      "held": 41174,
+      "earned": 7466794,
+      "fill": 0.5825713014680441,
+      "lost": 8445,
+      "spend": 5997256,
+      "ending": 409,
+      "pipeline": 430,
+      "reserve": 216133,
+      "contribution": 7168313,
+      "sensitive": 7085965,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1499756,
+          "status": "greedy",
+          "units": 1758
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1498324,
+          "status": "greedy",
+          "units": 1868
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499830,
+          "status": "greedy",
+          "units": 1854
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499346,
+          "status": "greedy",
+          "units": 1836
+        }
+      ]
+    },
+    "proportional": {
+      "starting": 5309,
+      "sold": 11669,
+      "held": 36346,
+      "earned": 6809530,
+      "fill": 0.5767880974741733,
+      "lost": 8562,
+      "spend": 5996762,
+      "ending": 136,
+      "pipeline": 450,
+      "reserve": 239563,
+      "contribution": 6497275,
+      "sensitive": 6424583,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1498522,
+          "status": "proportional",
+          "units": 1728
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499258,
+          "status": "proportional",
+          "units": 1726
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499488,
+          "status": "proportional",
+          "units": 1746
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499494,
+          "status": "proportional",
+          "units": 1746
+        }
+      ]
+    },
+    "optimized": {
+      "starting": 5309,
+      "sold": 11772,
+      "held": 40898,
+      "earned": 7464094,
+      "fill": 0.5818792941525381,
+      "lost": 8459,
+      "spend": 5999922,
+      "ending": 419,
+      "pipeline": 418,
+      "reserve": 216161,
+      "contribution": 7166137,
+      "sensitive": 7084341,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1499998,
+          "status": "Optimal",
+          "units": 1742
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499954,
+          "status": "Optimal",
+          "units": 1870
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499976,
+          "status": "Optimal",
+          "units": 1852
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499994,
+          "status": "Optimal",
+          "units": 1836
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-21",
+    "end": "2025-08-17",
+    "demand": 20450,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2,
+      "premium": 0
+    },
+    "rule": {
+      "starting": 5324,
+      "sold": 11280,
+      "held": 43466,
+      "earned": 6580541,
+      "fill": 0.5515892420537898,
+      "lost": 9170,
+      "spend": 5998286,
+      "ending": 616,
+      "pipeline": 322,
+      "reserve": 222632,
+      "contribution": 6270977,
+      "sensitive": 6184045,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1499030,
+          "status": "rule",
+          "units": 1766
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499718,
+          "status": "rule",
+          "units": 1658
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499722,
+          "status": "rule",
+          "units": 1848
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499816,
+          "status": "rule",
+          "units": 1622
+        }
+      ]
+    },
+    "greedy": {
+      "starting": 5324,
+      "sold": 11759,
+      "held": 37631,
+      "earned": 7498822,
+      "fill": 0.5750122249388753,
+      "lost": 8691,
+      "spend": 5997892,
+      "ending": 289,
+      "pipeline": 432,
+      "reserve": 225570,
+      "contribution": 7197990,
+      "sensitive": 7122728,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1499302,
+          "status": "greedy",
+          "units": 1682
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499560,
+          "status": "greedy",
+          "units": 1846
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499400,
+          "status": "greedy",
+          "units": 1816
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499630,
+          "status": "greedy",
+          "units": 1812
+        }
+      ]
+    },
+    "proportional": {
+      "starting": 5324,
+      "sold": 11622,
+      "held": 33334,
+      "earned": 6776858,
+      "fill": 0.5683129584352078,
+      "lost": 8828,
+      "spend": 5997952,
+      "ending": 124,
+      "pipeline": 448,
+      "reserve": 241711,
+      "contribution": 6468479,
+      "sensitive": 6401811,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1498942,
+          "status": "proportional",
+          "units": 1684
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499580,
+          "status": "proportional",
+          "units": 1728
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499438,
+          "status": "proportional",
+          "units": 1736
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499992,
+          "status": "proportional",
+          "units": 1722
+        }
+      ]
+    },
+    "optimized": {
+      "starting": 5324,
+      "sold": 11743,
+      "held": 37649,
+      "earned": 7500926,
+      "fill": 0.5742298288508557,
+      "lost": 8707,
+      "spend": 5999698,
+      "ending": 289,
+      "pipeline": 436,
+      "reserve": 225506,
+      "contribution": 7200122,
+      "sensitive": 7124824,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1499962,
+          "status": "Optimal",
+          "units": 1670
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499866,
+          "status": "Optimal",
+          "units": 1840
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499980,
+          "status": "Optimal",
+          "units": 1818
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499890,
+          "status": "Optimal",
+          "units": 1816
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-28",
+    "end": "2025-08-24",
+    "demand": 20694,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2,
+      "premium": 0
+    },
+    "rule": {
+      "starting": 5207,
+      "sold": 11298,
+      "held": 43640,
+      "earned": 6617142,
+      "fill": 0.5459553493766309,
+      "lost": 9396,
+      "spend": 5996420,
+      "ending": 633,
+      "pipeline": 326,
+      "reserve": 229920,
+      "contribution": 6299942,
+      "sensitive": 6212662,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1498378,
+          "status": "rule",
+          "units": 1866
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499962,
+          "status": "rule",
+          "units": 1654
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498838,
+          "status": "rule",
+          "units": 1726
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499242,
+          "status": "rule",
+          "units": 1804
+        }
+      ]
+    },
+    "greedy": {
+      "starting": 5207,
+      "sold": 11614,
+      "held": 37840,
+      "earned": 7427059,
+      "fill": 0.5612254759833768,
+      "lost": 9080,
+      "spend": 5994986,
+      "ending": 379,
+      "pipeline": 428,
+      "reserve": 223434,
+      "contribution": 7127945,
+      "sensitive": 7052265,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1499688,
+          "status": "greedy",
+          "units": 1720
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1498500,
+          "status": "greedy",
+          "units": 1842
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498370,
+          "status": "greedy",
+          "units": 1798
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1498428,
+          "status": "greedy",
+          "units": 1854
+        }
+      ]
+    },
+    "proportional": {
+      "starting": 5207,
+      "sold": 11538,
+      "held": 34049,
+      "earned": 6756508,
+      "fill": 0.5575529138880835,
+      "lost": 9156,
+      "spend": 5996652,
+      "ending": 165,
+      "pipeline": 452,
+      "reserve": 244103,
+      "contribution": 6444307,
+      "sensitive": 6376209,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1498820,
+          "status": "proportional",
+          "units": 1740
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1498770,
+          "status": "proportional",
+          "units": 1734
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499548,
+          "status": "proportional",
+          "units": 1732
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499514,
+          "status": "proportional",
+          "units": 1742
+        }
+      ]
+    },
+    "optimized": {
+      "starting": 5207,
+      "sold": 11612,
+      "held": 37904,
+      "earned": 7428869,
+      "fill": 0.561128829612448,
+      "lost": 9082,
+      "spend": 5999970,
+      "ending": 381,
+      "pipeline": 440,
+      "reserve": 223341,
+      "contribution": 7129720,
+      "sensitive": 7053912,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1499986,
+          "status": "Optimal",
+          "units": 1716
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499998,
+          "status": "Optimal",
+          "units": 1844
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499996,
+          "status": "Optimal",
+          "units": 1798
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499990,
+          "status": "Optimal",
+          "units": 1868
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-08-04",
+    "end": "2025-08-31",
+    "demand": 20840,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2,
+      "premium": 0
+    },
+    "rule": {
+      "starting": 5173,
+      "sold": 11144,
+      "held": 43688,
+      "earned": 6498118,
+      "fill": 0.5347408829174665,
+      "lost": 9696,
+      "spend": 5995590,
+      "ending": 629,
+      "pipeline": 338,
+      "reserve": 231842,
+      "contribution": 6178900,
+      "sensitive": 6091524,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1499442,
+          "status": "rule",
+          "units": 1704
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498342,
+          "status": "rule",
+          "units": 1740
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1498644,
+          "status": "rule",
+          "units": 1754
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499162,
+          "status": "rule",
+          "units": 1740
+        }
+      ]
+    },
+    "greedy": {
+      "starting": 5173,
+      "sold": 11583,
+      "held": 38095,
+      "earned": 7416562,
+      "fill": 0.5558061420345489,
+      "lost": 9257,
+      "spend": 5997530,
+      "ending": 350,
+      "pipeline": 468,
+      "reserve": 230288,
+      "contribution": 7110084,
+      "sensitive": 7033894,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1499694,
+          "status": "greedy",
+          "units": 1670
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498564,
+          "status": "greedy",
+          "units": 1810
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499560,
+          "status": "greedy",
+          "units": 1862
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499712,
+          "status": "greedy",
+          "units": 1886
+        }
+      ]
+    },
+    "proportional": {
+      "starting": 5173,
+      "sold": 11481,
+      "held": 34196,
+      "earned": 6724275,
+      "fill": 0.5509117082533589,
+      "lost": 9359,
+      "spend": 5996640,
+      "ending": 172,
+      "pipeline": 468,
+      "reserve": 244373,
+      "contribution": 6411510,
+      "sensitive": 6343118,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1497754,
+          "status": "proportional",
+          "units": 1694
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499756,
+          "status": "proportional",
+          "units": 1736
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499438,
+          "status": "proportional",
+          "units": 1750
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499692,
+          "status": "proportional",
+          "units": 1768
+        }
+      ]
+    },
+    "optimized": {
+      "starting": 5173,
+      "sold": 11607,
+      "held": 38176,
+      "earned": 7421380,
+      "fill": 0.556957773512476,
+      "lost": 9233,
+      "spend": 5999774,
+      "ending": 342,
+      "pipeline": 458,
+      "reserve": 230670,
+      "contribution": 7114358,
+      "sensitive": 7038006,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1499892,
+          "status": "Optimal",
+          "units": 1684
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499980,
+          "status": "Optimal",
+          "units": 1810
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499974,
+          "status": "Optimal",
+          "units": 1868
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499928,
+          "status": "Optimal",
+          "units": 1872
+        }
+      ]
+    }
+  }
+]

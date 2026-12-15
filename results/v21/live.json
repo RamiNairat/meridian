@@ -1,0 +1,60 @@
+{
+  "health": {
+    "status": "ready",
+    "rows": 65880,
+    "read_only": false,
+    "interactive_seconds": 3.0,
+    "version": "d3279332999d-4ca5cf8b",
+    "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58"
+  },
+  "index_sha256": "9bc91f472a1502403f7421233d8bd4ee5bca27b300545c22df77c537893ff38a",
+  "research": "64 of 64 complete synthetic trials. 256 of 256 recorded reviews certified, 0 fallbacks. Optimizer mean was higher by CAD 18.3658. Relative difference +0.0272%. Approximate paired 95% interval CAD +5.593 to +31.138. The interval excludes zero. The observed magnitude is small under the illustrative 0.1% screen. Wins 46, ties 0, losses 18. Fill difference -0.0477 pp (64 pairs). Compute time difference +787.9601 ms (64 pairs).",
+  "interactive": "64 of 64 complete synthetic trials. Uncertified or incomplete run. 252 of 256 recorded reviews certified, 4 fallbacks. Optimizer mean was higher by CAD 20.2183. Relative difference +0.0300%. Approximate paired 95% interval CAD +7.614 to +32.823. The interval excludes zero. The observed magnitude is small under the illustrative 0.1% screen. Wins 48, ties 0, losses 16. Fill difference -0.0465 pp (64 pairs). Compute time difference +545.6348 ms (64 pairs).",
+  "stress": "64 of 64 complete synthetic trials. Uncertified or incomplete run. 127 of 256 recorded reviews certified, 129 fallbacks. Optimizer mean was higher by CAD 10.5463. Relative difference +0.0156%. Approximate paired 95% interval CAD +0.945 to +20.148. The interval excludes zero. The observed magnitude is small under the illustrative 0.1% screen. Wins 35, ties 2, losses 27. Fill difference -0.0203 pp (64 pairs). Compute time difference +136.7499 ms (64 pairs).",
+  "demo": 0.35305983575148997,
+  "fresh": 0.3596256903807395,
+  "uci": 0.8168928742778649,
+  "plan": {
+    "run": "e51a696020189104",
+    "diagnostics": {
+      "mode": "interactive",
+      "limit_seconds": 3.0,
+      "objective": "contribution",
+      "premium": 0,
+      "objective_unit": "incremental cents",
+      "solver_gap": null,
+      "solver_status": null,
+      "incumbent": "not returned",
+      "budget": 1500000,
+      "method": "dynamic programming",
+      "termination": "complete",
+      "optimal": true,
+      "elapsed_seconds": 0.007640199997695163,
+      "objective_value": 1004417.6138959104,
+      "candidate_values": {
+        "greedy": 1003912.8675286103,
+        "cover": 795099.6468137935,
+        "no order": 0.0,
+        "dynamic programming": 1004417.6138959104
+      },
+      "spend": 1499938,
+      "utilization": 0.9999586666666667,
+      "selected": "dynamic programming",
+      "fallback_method": null,
+      "fallback_reason": null,
+      "gap": 0.0
+    },
+    "summary": {
+      "spend": 1499938,
+      "remaining": 62,
+      "lost": 1596.42,
+      "fill": 0.8073984289160636,
+      "objective": 1004417.61,
+      "contribution": 4009045.55,
+      "units": 1806,
+      "lines": 72,
+      "risk": 0.6989583333333333
+    },
+    "status": "Optimal"
+  }
+}

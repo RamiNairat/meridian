@@ -1,0 +1,4 @@
+sku,on_hand_units,landed_cost_cad,net_sale_price_cad,units_per_pack,max_packs
+A,8,12,24,6,6
+B,4,10,25,6,6
+C,3,20,28,4,6

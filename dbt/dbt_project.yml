@@ -1,0 +1,7 @@
+name: meridian
+version: 2.0.0
+config-version: 2
+profile: meridian
+models:
+  meridian:
+    +materialized: table

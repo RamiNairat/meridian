@@ -1,0 +1,24 @@
+{
+  "cold": {
+    "warehouse_s": 0.962000600004103,
+    "forecast_s": 2.7236887000035495,
+    "plan_s": 0.07055859999672975,
+    "rows": 65880,
+    "spend": 1499938,
+    "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+    "process_s": 8.413548299999093
+  },
+  "cached": {
+    "warehouse_s": 0.19091669999761507,
+    "forecast_s": 0.055734000001393724,
+    "plan_s": 0.07797199999913573,
+    "rows": 65880,
+    "spend": 1499938,
+    "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+    "process_s": 5.948566400002164
+  },
+  "python": "3.12.14",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 20
+}

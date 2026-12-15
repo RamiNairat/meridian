@@ -1,0 +1,294 @@
+{
+  "mode": "selected loss",
+  "expected": 1,
+  "trials": [
+    {
+      "seed": 93200,
+      "budget": 1100000,
+      "delay": 0,
+      "volatility": 0,
+      "holding": 2,
+      "service": 0.8,
+      "stock_ratio": 0.45,
+      "demand": 20047,
+      "hash": "8d4ffb698ad87127711f025c4c217b75d3608ae68dbc367d7ee719c060f2416f",
+      "demand_hash": "4d2267f04ce02c798aeeca6739a17829dcef8e4d45fdfac4c51b618fb1131b88",
+      "greedy": {
+        "starting": 3003,
+        "sold": 7552,
+        "held": 19018,
+        "earned": 5923116,
+        "fill": 0.37671472040704346,
+        "lost": 12495,
+        "spend": 4397858,
+        "ending": 223,
+        "pipeline": 506,
+        "reserve": 277661,
+        "contribution": 5607419,
+        "sensitive": 5569383,
+        "weeks": [
+          {
+            "date": "2025-08-04",
+            "spend": 1099078,
+            "status": "greedy",
+            "units": 1308
+          },
+          {
+            "date": "2025-08-11",
+            "spend": 1099670,
+            "status": "greedy",
+            "units": 1304
+          },
+          {
+            "date": "2025-08-18",
+            "spend": 1099626,
+            "status": "greedy",
+            "units": 1308
+          },
+          {
+            "date": "2025-08-25",
+            "spend": 1099484,
+            "status": "greedy",
+            "units": 1358
+          }
+        ],
+        "seconds": 1.012573900006828
+      },
+      "rule": {
+        "starting": 3003,
+        "sold": 7360,
+        "held": 21304,
+        "earned": 5050838,
+        "fill": 0.36713722751533895,
+        "lost": 12687,
+        "spend": 4399454,
+        "ending": 307,
+        "pipeline": 110,
+        "reserve": 305752,
+        "contribution": 4702478,
+        "sensitive": 4659870,
+        "weeks": [
+          {
+            "date": "2025-08-04",
+            "spend": 1099904,
+            "status": "rule",
+            "units": 1164
+          },
+          {
+            "date": "2025-08-11",
+            "spend": 1099984,
+            "status": "rule",
+            "units": 1142
+          },
+          {
+            "date": "2025-08-18",
+            "spend": 1099968,
+            "status": "rule",
+            "units": 1276
+          },
+          {
+            "date": "2025-08-25",
+            "spend": 1099598,
+            "status": "rule",
+            "units": 1192
+          }
+        ],
+        "seconds": 0.9732339000038337
+      },
+      "optimized": {
+        "starting": 3003,
+        "sold": 7559,
+        "held": 19000,
+        "earned": 5918548,
+        "fill": 0.37706389983538685,
+        "lost": 12488,
+        "spend": 4399950,
+        "ending": 218,
+        "pipeline": 520,
+        "reserve": 277533,
+        "contribution": 5603015,
+        "sensitive": 5565015,
+        "weeks": [
+          {
+            "date": "2025-08-04",
+            "spend": 1099960,
+            "status": "Optimal",
+            "diagnostics": {
+              "mode": "research",
+              "limit_seconds": 30.0,
+              "objective": "contribution",
+              "premium": 0,
+              "objective_unit": "incremental cents",
+              "solver_gap": null,
+              "solver_status": null,
+              "incumbent": "not returned",
+              "budget": 1100000,
+              "method": "dynamic programming",
+              "termination": "complete",
+              "optimal": true,
+              "elapsed_seconds": 0.11771269999735523,
+              "objective_value": 1065033.854742784,
+              "candidate_values": {
+                "greedy": 1064461.411555096,
+                "cover": 628438.9627054761,
+                "no order": 0.0,
+                "dynamic programming": 1065033.854742784
+              },
+              "spend": 1099960,
+              "utilization": 0.9999636363636364,
+              "selected": "dynamic programming",
+              "fallback_method": null,
+              "fallback_reason": null,
+              "gap": 0.0
+            },
+            "units": 1310
+          },
+          {
+            "date": "2025-08-11",
+            "spend": 1099990,
+            "status": "Optimal",
+            "diagnostics": {
+              "mode": "research",
+              "limit_seconds": 30.0,
+              "objective": "contribution",
+              "premium": 0,
+              "objective_unit": "incremental cents",
+              "solver_gap": null,
+              "solver_status": null,
+              "incumbent": "not returned",
+              "budget": 1100000,
+              "method": "dynamic programming",
+              "termination": "complete",
+              "optimal": true,
+              "elapsed_seconds": 0.08726749999914318,
+              "objective_value": 1092339.181539928,
+              "candidate_values": {
+                "greedy": 1092082.1453530737,
+                "cover": 563983.6824295811,
+                "no order": 0.0,
+                "dynamic programming": 1092339.181539928
+              },
+              "spend": 1099990,
+              "utilization": 0.999990909090909,
+              "selected": "dynamic programming",
+              "fallback_method": null,
+              "fallback_reason": null,
+              "gap": 0.0
+            },
+            "units": 1308
+          },
+          {
+            "date": "2025-08-18",
+            "spend": 1100000,
+            "status": "Optimal",
+            "diagnostics": {
+              "mode": "research",
+              "limit_seconds": 30.0,
+              "objective": "contribution",
+              "premium": 0,
+              "objective_unit": "incremental cents",
+              "solver_gap": null,
+              "solver_status": null,
+              "incumbent": "not returned",
+              "budget": 1100000,
+              "method": "dynamic programming",
+              "termination": "complete",
+              "optimal": true,
+              "elapsed_seconds": 0.18137510000087786,
+              "objective_value": 1092161.8871302654,
+              "candidate_values": {
+                "greedy": 1091574.3861305905,
+                "cover": 558304.3347834229,
+                "no order": 0.0,
+                "dynamic programming": 1092161.8871302654
+              },
+              "spend": 1100000,
+              "utilization": 1.0,
+              "selected": "dynamic programming",
+              "fallback_method": null,
+              "fallback_reason": null,
+              "gap": 0.0
+            },
+            "units": 1310
+          },
+          {
+            "date": "2025-08-25",
+            "spend": 1100000,
+            "status": "Optimal",
+            "diagnostics": {
+              "mode": "research",
+              "limit_seconds": 30.0,
+              "objective": "contribution",
+              "premium": 0,
+              "objective_unit": "incremental cents",
+              "solver_gap": null,
+              "solver_status": null,
+              "incumbent": "not returned",
+              "budget": 1100000,
+              "method": "dynamic programming",
+              "termination": "complete",
+              "optimal": true,
+              "elapsed_seconds": 0.02186610001081135,
+              "objective_value": 1055934.8760138564,
+              "candidate_values": {
+                "greedy": 1054961.5481698816,
+                "cover": 494403.40233230835,
+                "no order": 0.0,
+                "dynamic programming": 1055934.8760138564
+              },
+              "spend": 1100000,
+              "utilization": 1.0,
+              "selected": "dynamic programming",
+              "fallback_method": null,
+              "fallback_reason": null,
+              "gap": 0.0
+            },
+            "units": 1366
+          }
+        ],
+        "seconds": 1.3637971999996807
+      },
+      "proportional": {
+        "starting": 3003,
+        "sold": 7327,
+        "held": 12745,
+        "earned": 5117031,
+        "fill": 0.36549109592457724,
+        "lost": 12720,
+        "spend": 4397910,
+        "ending": 48,
+        "pipeline": 368,
+        "reserve": 304220,
+        "contribution": 4787321,
+        "sensitive": 4761831,
+        "weeks": [
+          {
+            "date": "2025-08-04",
+            "spend": 1099758,
+            "status": "proportional",
+            "units": 1166
+          },
+          {
+            "date": "2025-08-11",
+            "spend": 1099376,
+            "status": "proportional",
+            "units": 1178
+          },
+          {
+            "date": "2025-08-18",
+            "spend": 1099658,
+            "status": "proportional",
+            "units": 1188
+          },
+          {
+            "date": "2025-08-25",
+            "spend": 1099118,
+            "status": "proportional",
+            "units": 1208
+          }
+        ],
+        "seconds": 1.0617382000054931
+      }
+    }
+  ]
+}

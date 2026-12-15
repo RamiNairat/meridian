@@ -1,0 +1,5 @@
+date,store,sku,units,price
+2025-02-30,Annex,T-1,2,12
+2025-04-02,Annex,T-1,three,12
+2025-04-03,Annex,T-2,1,-3
+2025-04-04,,T-1,1,10

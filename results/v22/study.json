@@ -1,0 +1,7032 @@
+{
+  "version": "review-2.2.0",
+  "solver": "4ca5cf8bf1e028be5d103401767f75f2cc27d2a5ee27d91109d66226007731af",
+  "generated": 80,
+  "included": 78,
+  "threshold_counts": {
+    "21": 80,
+    "28": 78,
+    "35": 13
+  },
+  "fallback_count": 0,
+  "trials": [
+    {
+      "seed": 22000,
+      "lead": 2,
+      "budget": 35500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0062766000046394765,
+      "truth": 278,
+      "absolute_error": 129.69686928211942,
+      "signed_error": -43.23847282906384,
+      "greedy": {
+        "units": [
+          0,
+          24,
+          18,
+          0,
+          0,
+          6
+        ],
+        "seconds": 0.00014139999984763563,
+        "spend": 35400,
+        "served": 156,
+        "fill": 0.5611510791366906,
+        "contribution": 173124
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 35500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0021903000015299767,
+        "objective_value": 57076.6875,
+        "candidate_values": {
+          "greedy": 56412.21875,
+          "cover": 17418.03125,
+          "no order": 0.0,
+          "dynamic programming": 57076.6875
+        },
+        "spend": 34400,
+        "utilization": 0.9690140845070423,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          16,
+          24,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0023082999978214502,
+        "spend": 34400,
+        "served": 156,
+        "fill": 0.5611510791366906,
+        "contribution": 182392
+      },
+      "cover": {
+        "units": [
+          0,
+          4,
+          0,
+          15,
+          0,
+          0
+        ],
+        "seconds": 0.00027039999258704484,
+        "spend": 35000,
+        "served": 143,
+        "fill": 0.5143884892086331,
+        "contribution": 142948
+      }
+    },
+    {
+      "seed": 22001,
+      "lead": 3,
+      "budget": 21200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007131500024115667,
+      "truth": 327,
+      "absolute_error": 228.12652776129707,
+      "signed_error": -31.87668148132166,
+      "cover": {
+        "units": [
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00026760000037029386,
+        "spend": 19800,
+        "served": 202,
+        "fill": 0.617737003058104,
+        "contribution": 155360
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 21200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014971000200603157,
+        "objective_value": 11988.875,
+        "candidate_values": {
+          "greedy": 11792.34375,
+          "cover": 1645.0625,
+          "no order": 0.0,
+          "dynamic programming": 11988.875
+        },
+        "spend": 21000,
+        "utilization": 0.9905660377358491,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          6,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        "seconds": 0.0016104000096675009,
+        "spend": 21000,
+        "served": 185,
+        "fill": 0.5657492354740061,
+        "contribution": 153472
+      },
+      "greedy": {
+        "units": [
+          6,
+          8,
+          0,
+          0,
+          9,
+          0
+        ],
+        "seconds": 0.00012399998377077281,
+        "spend": 19400,
+        "served": 185,
+        "fill": 0.5657492354740061,
+        "contribution": 153332
+      }
+    },
+    {
+      "seed": 22002,
+      "lead": 5,
+      "budget": 46200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006603399990126491,
+      "truth": 233,
+      "absolute_error": 97.6858076563959,
+      "signed_error": 30.411866564807738,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          9,
+          0,
+          18
+        ],
+        "seconds": 0.00013130001025274396,
+        "spend": 38700,
+        "served": 143,
+        "fill": 0.6137339055793991,
+        "contribution": 134848
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 46200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015437999973073602,
+        "objective_value": 37219.375,
+        "candidate_values": {
+          "greedy": 36454.15625,
+          "cover": 18696.4375,
+          "no order": 0.0,
+          "dynamic programming": 37219.375
+        },
+        "spend": 43800,
+        "utilization": 0.948051948051948,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          7,
+          0,
+          0,
+          9,
+          18
+        ],
+        "seconds": 0.0016439000028185546,
+        "spend": 43800,
+        "served": 150,
+        "fill": 0.6437768240343348,
+        "contribution": 136100
+      },
+      "cover": {
+        "units": [
+          0,
+          28,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00023330000112764537,
+        "spend": 42000,
+        "served": 140,
+        "fill": 0.6008583690987125,
+        "contribution": 112540
+      }
+    },
+    {
+      "seed": 22003,
+      "lead": 5,
+      "budget": 13400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006647400005022064,
+      "truth": 320,
+      "absolute_error": 174.31445818287924,
+      "signed_error": 34.649851300625286,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 13400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016370999801438302,
+        "objective_value": 17969.28125,
+        "candidate_values": {
+          "greedy": 17969.28125,
+          "cover": 17969.28125,
+          "no order": 0.0,
+          "dynamic programming": 17969.28125
+        },
+        "spend": 13200,
+        "utilization": 0.9850746268656716,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.001735700003337115,
+        "spend": 13200,
+        "served": 169,
+        "fill": 0.528125,
+        "contribution": 177248
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.00022960000205785036,
+        "spend": 13200,
+        "served": 169,
+        "fill": 0.528125,
+        "contribution": 177248
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.00013020000187680125,
+        "spend": 13200,
+        "served": 169,
+        "fill": 0.528125,
+        "contribution": 177248
+      }
+    },
+    {
+      "seed": 22004,
+      "lead": 2,
+      "budget": 13800,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006034399993950501,
+      "truth": 202,
+      "absolute_error": 132.5755733981772,
+      "signed_error": 6.104811414433291,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 13800,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0013309000059962273,
+        "objective_value": 29171.84375,
+        "candidate_values": {
+          "greedy": 29171.84375,
+          "cover": 26869.8125,
+          "no order": 0.0,
+          "dynamic programming": 29171.84375
+        },
+        "spend": 13200,
+        "utilization": 0.9565217391304348,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          14,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0014315999869722873,
+        "spend": 13200,
+        "served": 138,
+        "fill": 0.6831683168316832,
+        "contribution": 196296
+      },
+      "cover": {
+        "units": [
+          21,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00022009998792782426,
+        "spend": 12600,
+        "served": 132,
+        "fill": 0.6534653465346535,
+        "contribution": 184812
+      },
+      "greedy": {
+        "units": [
+          14,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00010200001997873187,
+        "spend": 13200,
+        "served": 138,
+        "fill": 0.6831683168316832,
+        "contribution": 196296
+      }
+    },
+    {
+      "seed": 22005,
+      "lead": 6,
+      "budget": 21000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0059686000167857856,
+      "truth": 456,
+      "absolute_error": 209.72305764411027,
+      "signed_error": -108.24837092731829,
+      "cover": {
+        "units": [
+          0,
+          0,
+          12,
+          6,
+          16,
+          0
+        ],
+        "seconds": 0.00024369999300688505,
+        "spend": 21000,
+        "served": 217,
+        "fill": 0.4758771929824561,
+        "contribution": 220668
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 21000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.00159420000272803,
+        "objective_value": 53252.15625,
+        "candidate_values": {
+          "greedy": 53252.15625,
+          "cover": 31641.125,
+          "no order": 0.0,
+          "dynamic programming": 53252.15625
+        },
+        "spend": 20800,
+        "utilization": 0.9904761904761905,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          16,
+          16,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.0016866000078152865,
+        "spend": 20800,
+        "served": 231,
+        "fill": 0.506578947368421,
+        "contribution": 244788
+      },
+      "greedy": {
+        "units": [
+          0,
+          16,
+          16,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.0001340000017080456,
+        "spend": 20800,
+        "served": 231,
+        "fill": 0.506578947368421,
+        "contribution": 244788
+      }
+    },
+    {
+      "seed": 22006,
+      "lead": 6,
+      "budget": 30000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006008099997416139,
+      "truth": 325,
+      "absolute_error": 147.04715909748003,
+      "signed_error": -58.296571025454206,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 30000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001556000002892688,
+        "objective_value": 54611.53125,
+        "candidate_values": {
+          "greedy": 54611.53125,
+          "cover": 19364.125,
+          "no order": 0.0,
+          "dynamic programming": 54611.53125
+        },
+        "spend": 30000,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          6,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.001651099999435246,
+        "spend": 30000,
+        "served": 142,
+        "fill": 0.4369230769230769,
+        "contribution": 195720
+      },
+      "cover": {
+        "units": [
+          0,
+          6,
+          10,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00022600000374950469,
+        "spend": 28000,
+        "served": 128,
+        "fill": 0.39384615384615385,
+        "contribution": 157684
+      },
+      "greedy": {
+        "units": [
+          6,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0001241000136360526,
+        "spend": 30000,
+        "served": 142,
+        "fill": 0.4369230769230769,
+        "contribution": 195720
+      }
+    },
+    {
+      "seed": 22007,
+      "lead": 4,
+      "budget": 30200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006118899997090921,
+      "truth": 182,
+      "absolute_error": 125.99158489032604,
+      "signed_error": 65.7277904104812,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 30200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.00158680000458844,
+        "objective_value": 51571.90625,
+        "candidate_values": {
+          "greedy": 51571.90625,
+          "cover": 23582.5,
+          "no order": 0.0,
+          "dynamic programming": 51571.90625
+        },
+        "spend": 29800,
+        "utilization": 0.9867549668874173,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          16,
+          0,
+          0,
+          0,
+          18,
+          0
+        ],
+        "seconds": 0.0016868000093381852,
+        "spend": 29800,
+        "served": 152,
+        "fill": 0.8351648351648352,
+        "contribution": 235372
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          12,
+          3,
+          0
+        ],
+        "seconds": 0.0002246999938506633,
+        "spend": 29100,
+        "served": 130,
+        "fill": 0.7142857142857143,
+        "contribution": 202924
+      },
+      "greedy": {
+        "units": [
+          16,
+          0,
+          0,
+          0,
+          18,
+          0
+        ],
+        "seconds": 0.00011870000162161887,
+        "spend": 29800,
+        "served": 152,
+        "fill": 0.8351648351648352,
+        "contribution": 235372
+      }
+    },
+    {
+      "seed": 22008,
+      "lead": 5,
+      "budget": 21000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.005961399991065264,
+      "truth": 445,
+      "absolute_error": 232.82067991336285,
+      "signed_error": -126.10064036161597,
+      "cover": {
+        "units": [
+          0,
+          8,
+          0,
+          6,
+          0,
+          0
+        ],
+        "seconds": 0.0002401999954599887,
+        "spend": 21000,
+        "served": 159,
+        "fill": 0.35730337078651686,
+        "contribution": 170472
+      },
+      "greedy": {
+        "units": [
+          0,
+          16,
+          16,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00012389998300932348,
+        "spend": 20800,
+        "served": 168,
+        "fill": 0.3775280898876405,
+        "contribution": 173700
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 21000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015436999965459108,
+        "objective_value": 27903.03125,
+        "candidate_values": {
+          "greedy": 27903.03125,
+          "cover": 20380.40625,
+          "no order": 0.0,
+          "dynamic programming": 27903.03125
+        },
+        "spend": 20800,
+        "utilization": 0.9904761904761905,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          16,
+          16,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0016347999917343259,
+        "spend": 20800,
+        "served": 168,
+        "fill": 0.3775280898876405,
+        "contribution": 173700
+      }
+    },
+    {
+      "seed": 22009,
+      "lead": 6,
+      "budget": 42800,
+      "accepted": {
+        "21": true,
+        "28": false,
+        "35": false
+      },
+      "exclusions": {
+        "P5": [
+          "Only 27 of 28 required in-stock days."
+        ]
+      }
+    },
+    {
+      "seed": 22010,
+      "lead": 5,
+      "budget": 16300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.005797299992991611,
+      "truth": 189,
+      "absolute_error": 158.80041567332967,
+      "signed_error": 101.37168531083806,
+      "cover": {
+        "units": [
+          0,
+          6,
+          0,
+          8,
+          0,
+          0
+        ],
+        "seconds": 0.00024319998919963837,
+        "spend": 15800,
+        "served": 125,
+        "fill": 0.6613756613756614,
+        "contribution": 108104
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 16300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0013768999779131263,
+        "objective_value": 24544.25,
+        "candidate_values": {
+          "greedy": 24544.25,
+          "cover": 10529.78125,
+          "no order": 0.0,
+          "dynamic programming": 24544.25
+        },
+        "spend": 16300,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          9,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.0014672999968752265,
+        "spend": 16300,
+        "served": 119,
+        "fill": 0.6296296296296297,
+        "contribution": 105880
+      },
+      "greedy": {
+        "units": [
+          9,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.00012149999383836985,
+        "spend": 16300,
+        "served": 119,
+        "fill": 0.6296296296296297,
+        "contribution": 105880
+      }
+    },
+    {
+      "seed": 22011,
+      "lead": 1,
+      "budget": 36300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00580939999781549,
+      "truth": 331,
+      "absolute_error": 210.2806447562545,
+      "signed_error": -150.06631052972517,
+      "greedy": {
+        "units": [
+          12,
+          0,
+          16,
+          0,
+          15,
+          0
+        ],
+        "seconds": 0.000139000010676682,
+        "spend": 34100,
+        "served": 112,
+        "fill": 0.338368580060423,
+        "contribution": 151616
+      },
+      "cover": {
+        "units": [
+          2,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        "seconds": 0.0002201999886892736,
+        "spend": 36200,
+        "served": 109,
+        "fill": 0.3293051359516616,
+        "contribution": 128292
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 36300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0021192999847698957,
+        "objective_value": 58566.34375,
+        "candidate_values": {
+          "greedy": 58566.34375,
+          "cover": 26988.15625,
+          "no order": 0.0,
+          "dynamic programming": 58566.34375
+        },
+        "spend": 34100,
+        "utilization": 0.9393939393939394,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          12,
+          0,
+          16,
+          0,
+          15,
+          0
+        ],
+        "seconds": 0.0022171999735292047,
+        "spend": 34100,
+        "served": 112,
+        "fill": 0.338368580060423,
+        "contribution": 151616
+      }
+    },
+    {
+      "seed": 22012,
+      "lead": 2,
+      "budget": 34700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006112699978984892,
+      "truth": 254,
+      "absolute_error": 144.78858520674953,
+      "signed_error": -71.97468483187353,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          3,
+          0,
+          24,
+          16
+        ],
+        "seconds": 0.00013050000416114926,
+        "spend": 33700,
+        "served": 132,
+        "fill": 0.5196850393700787,
+        "contribution": 174260
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 34700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001636900007724762,
+        "objective_value": 43192.1875,
+        "candidate_values": {
+          "greedy": 43192.1875,
+          "cover": 43192.1875,
+          "no order": 0.0,
+          "dynamic programming": 43192.1875
+        },
+        "spend": 33700,
+        "utilization": 0.9711815561959655,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          3,
+          0,
+          24,
+          16
+        ],
+        "seconds": 0.0017333000141661614,
+        "spend": 33700,
+        "served": 132,
+        "fill": 0.5196850393700787,
+        "contribution": 174260
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          3,
+          0,
+          24,
+          16
+        ],
+        "seconds": 0.000218700006371364,
+        "spend": 33700,
+        "served": 132,
+        "fill": 0.5196850393700787,
+        "contribution": 174260
+      }
+    },
+    {
+      "seed": 22013,
+      "lead": 7,
+      "budget": 47600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0059634000062942505,
+      "truth": 417,
+      "absolute_error": 210.85958668059376,
+      "signed_error": -52.58467583526593,
+      "cover": {
+        "units": [
+          12,
+          0,
+          2,
+          0,
+          40,
+          0
+        ],
+        "seconds": 0.00024049999774433672,
+        "spend": 46000,
+        "served": 217,
+        "fill": 0.5203836930455635,
+        "contribution": 177928
+      },
+      "greedy": {
+        "units": [
+          0,
+          12,
+          0,
+          6,
+          40,
+          8
+        ],
+        "seconds": 0.0001343999756500125,
+        "spend": 47000,
+        "served": 213,
+        "fill": 0.5107913669064749,
+        "contribution": 184692
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 47600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017579000268597156,
+        "objective_value": 67673.875,
+        "candidate_values": {
+          "greedy": 67664.875,
+          "cover": 45122.3125,
+          "no order": 0.0,
+          "dynamic programming": 67673.875
+        },
+        "spend": 47300,
+        "utilization": 0.9936974789915967,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          15,
+          0,
+          6,
+          40,
+          0
+        ],
+        "seconds": 0.0018515000119805336,
+        "spend": 47300,
+        "served": 213,
+        "fill": 0.5107913669064749,
+        "contribution": 184832
+      }
+    },
+    {
+      "seed": 22014,
+      "lead": 6,
+      "budget": 16300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005973499995889142,
+      "truth": 339,
+      "absolute_error": 131.56813186813187,
+      "signed_error": 16.833333333333332,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          12,
+          2,
+          0
+        ],
+        "seconds": 0.00013390000094659626,
+        "spend": 14600,
+        "served": 224,
+        "fill": 0.6607669616519174,
+        "contribution": 211744
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          12,
+          2,
+          0
+        ],
+        "seconds": 0.00022899999748915434,
+        "spend": 14600,
+        "served": 224,
+        "fill": 0.6607669616519174,
+        "contribution": 211744
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 16300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015824000001884997,
+        "objective_value": 7179.875,
+        "candidate_values": {
+          "greedy": 6761.96875,
+          "cover": 6761.96875,
+          "no order": 0.0,
+          "dynamic programming": 7179.875
+        },
+        "spend": 16200,
+        "utilization": 0.9938650306748467,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        "seconds": 0.0016764000174589455,
+        "spend": 16200,
+        "served": 221,
+        "fill": 0.6519174041297935,
+        "contribution": 213164
+      }
+    },
+    {
+      "seed": 22015,
+      "lead": 6,
+      "budget": 45300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005975000007310882,
+      "truth": 249,
+      "absolute_error": 191.0949018710048,
+      "signed_error": 43.19671451914099,
+      "cover": {
+        "units": [
+          0,
+          21,
+          28,
+          0,
+          0,
+          3
+        ],
+        "seconds": 0.0002505000156816095,
+        "spend": 44200,
+        "served": 161,
+        "fill": 0.6465863453815262,
+        "contribution": 112300
+      },
+      "greedy": {
+        "units": [
+          0,
+          3,
+          56,
+          3,
+          0,
+          24
+        ],
+        "seconds": 0.00012340000830590725,
+        "spend": 45200,
+        "served": 183,
+        "fill": 0.7349397590361446,
+        "contribution": 135764
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 45300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001645500015001744,
+        "objective_value": 32456.40625,
+        "candidate_values": {
+          "greedy": 32456.40625,
+          "cover": 13835.0,
+          "no order": 0.0,
+          "dynamic programming": 32456.40625
+        },
+        "spend": 45200,
+        "utilization": 0.9977924944812362,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          3,
+          56,
+          3,
+          0,
+          24
+        ],
+        "seconds": 0.0017562000139150769,
+        "spend": 45200,
+        "served": 183,
+        "fill": 0.7349397590361446,
+        "contribution": 135764
+      }
+    },
+    {
+      "seed": 22016,
+      "lead": 6,
+      "budget": 31200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006213499989826232,
+      "truth": 334,
+      "absolute_error": 171.9702420190225,
+      "signed_error": 19.293028219857483,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        "seconds": 0.00026050000451505184,
+        "spend": 30000,
+        "served": 166,
+        "fill": 0.49700598802395207,
+        "contribution": 206872
+      },
+      "greedy": {
+        "units": [
+          0,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00013079997734166682,
+        "spend": 28800,
+        "served": 182,
+        "fill": 0.5449101796407185,
+        "contribution": 264608
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 31200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014436000201385468,
+        "objective_value": 61786.15625,
+        "candidate_values": {
+          "greedy": 61786.15625,
+          "cover": 13472.90625,
+          "no order": 0.0,
+          "dynamic programming": 61786.15625
+        },
+        "spend": 28800,
+        "utilization": 0.9230769230769231,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0015459999849554151,
+        "spend": 28800,
+        "served": 182,
+        "fill": 0.5449101796407185,
+        "contribution": 264608
+      }
+    },
+    {
+      "seed": 22017,
+      "lead": 2,
+      "budget": 37500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006396300013875589,
+      "truth": 112,
+      "absolute_error": 115.66648154477102,
+      "signed_error": 55.97680280246069,
+      "greedy": {
+        "units": [
+          0,
+          10,
+          0,
+          0,
+          2,
+          8
+        ],
+        "seconds": 0.00014200000441633165,
+        "spend": 36800,
+        "served": 89,
+        "fill": 0.7946428571428571,
+        "contribution": 33884
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          12,
+          0,
+          0,
+          8
+        ],
+        "seconds": 0.0002486000012140721,
+        "spend": 36000,
+        "served": 85,
+        "fill": 0.7589285714285714,
+        "contribution": 32232
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 37500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018706000118982047,
+        "objective_value": 14483.8125,
+        "candidate_values": {
+          "greedy": 14483.8125,
+          "cover": 11000.15625,
+          "no order": 0.0,
+          "dynamic programming": 14483.8125
+        },
+        "spend": 36800,
+        "utilization": 0.9813333333333333,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          10,
+          0,
+          0,
+          2,
+          8
+        ],
+        "seconds": 0.001989299984415993,
+        "spend": 36800,
+        "served": 89,
+        "fill": 0.7946428571428571,
+        "contribution": 33884
+      }
+    },
+    {
+      "seed": 22018,
+      "lead": 7,
+      "budget": 22400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007515699981013313,
+      "truth": 226,
+      "absolute_error": 212.2519116212401,
+      "signed_error": 187.4293667533232,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          24,
+          0,
+          2
+        ],
+        "seconds": 0.00026980001712217927,
+        "spend": 22200,
+        "served": 170,
+        "fill": 0.7522123893805309,
+        "contribution": 218124
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 22400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016300000133924186,
+        "objective_value": 43035.0,
+        "candidate_values": {
+          "greedy": 43035.0,
+          "cover": 8259.84375,
+          "no order": 0.0,
+          "dynamic programming": 43035.0
+        },
+        "spend": 20800,
+        "utilization": 0.9285714285714286,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          6,
+          8,
+          0,
+          0,
+          16
+        ],
+        "seconds": 0.0017493999912403524,
+        "spend": 20800,
+        "served": 162,
+        "fill": 0.7168141592920354,
+        "contribution": 238788
+      },
+      "greedy": {
+        "units": [
+          0,
+          6,
+          8,
+          0,
+          0,
+          16
+        ],
+        "seconds": 0.00014519999967887998,
+        "spend": 20800,
+        "served": 162,
+        "fill": 0.7168141592920354,
+        "contribution": 238788
+      }
+    },
+    {
+      "seed": 22019,
+      "lead": 1,
+      "budget": 32500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007323300000280142,
+      "truth": 137,
+      "absolute_error": 97.6516932075316,
+      "signed_error": 43.25957053457401,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 32500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017395000031683594,
+        "objective_value": 48533.5625,
+        "candidate_values": {
+          "greedy": 41472.65625,
+          "cover": 40814.71875,
+          "no order": 0.0,
+          "dynamic programming": 48533.5625
+        },
+        "spend": 31200,
+        "utilization": 0.96,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          9,
+          0,
+          0,
+          0,
+          25
+        ],
+        "seconds": 0.0018663000082597136,
+        "spend": 31200,
+        "served": 118,
+        "fill": 0.8613138686131386,
+        "contribution": 151656
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          14,
+          35
+        ],
+        "seconds": 0.00023740000324323773,
+        "spend": 32200,
+        "served": 109,
+        "fill": 0.7956204379562044,
+        "contribution": 135776
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          4,
+          7,
+          35
+        ],
+        "seconds": 0.00011179997818544507,
+        "spend": 31000,
+        "served": 109,
+        "fill": 0.7956204379562044,
+        "contribution": 135860
+      }
+    },
+    {
+      "seed": 22020,
+      "lead": 4,
+      "budget": 33600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006510400009574369,
+      "truth": 233,
+      "absolute_error": 89.93220551378445,
+      "signed_error": 38.29427736006683,
+      "cover": {
+        "units": [
+          0,
+          30,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00023999999393709004,
+        "spend": 33000,
+        "served": 200,
+        "fill": 0.8583690987124464,
+        "contribution": 194440
+      },
+      "greedy": {
+        "units": [
+          10,
+          18,
+          0,
+          0,
+          0,
+          4
+        ],
+        "seconds": 0.00012320000678300858,
+        "spend": 33200,
+        "served": 190,
+        "fill": 0.8154506437768241,
+        "contribution": 184728
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 33600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016398000007029623,
+        "objective_value": 34771.0625,
+        "candidate_values": {
+          "greedy": 34771.0625,
+          "cover": 31278.375,
+          "no order": 0.0,
+          "dynamic programming": 34771.0625
+        },
+        "spend": 33200,
+        "utilization": 0.9880952380952381,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          10,
+          18,
+          0,
+          0,
+          0,
+          4
+        ],
+        "seconds": 0.0017445000121369958,
+        "spend": 33200,
+        "served": 190,
+        "fill": 0.8154506437768241,
+        "contribution": 184728
+      }
+    },
+    {
+      "seed": 22021,
+      "lead": 1,
+      "budget": 17300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0067192999995313585,
+      "truth": 114,
+      "absolute_error": 88.45636716224952,
+      "signed_error": 49.112470535999954,
+      "cover": {
+        "units": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00031200001831166446,
+        "spend": 14400,
+        "served": 91,
+        "fill": 0.7982456140350878,
+        "contribution": 138212
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 17300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017530999903101474,
+        "objective_value": 13947.1875,
+        "candidate_values": {
+          "greedy": 13636.4375,
+          "cover": 2781.96875,
+          "no order": 0.0,
+          "dynamic programming": 13947.1875
+        },
+        "spend": 17100,
+        "utilization": 0.9884393063583815,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0019144999969284981,
+        "spend": 17100,
+        "served": 100,
+        "fill": 0.8771929824561403,
+        "contribution": 152616
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          6,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.0001762000028975308,
+        "spend": 15900,
+        "served": 100,
+        "fill": 0.8771929824561403,
+        "contribution": 151952
+      }
+    },
+    {
+      "seed": 22022,
+      "lead": 5,
+      "budget": 31200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005616700014797971,
+      "truth": 157,
+      "absolute_error": 166.2622401592216,
+      "signed_error": 118.49400707651482,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          8,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.00015460001304745674,
+        "spend": 30400,
+        "served": 104,
+        "fill": 0.6624203821656051,
+        "contribution": 163988
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          12,
+          8,
+          0
+        ],
+        "seconds": 0.00024589998065494,
+        "spend": 30400,
+        "served": 98,
+        "fill": 0.6242038216560509,
+        "contribution": 150384
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 31200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016946000105235726,
+        "objective_value": 41573.8125,
+        "candidate_values": {
+          "greedy": 41573.8125,
+          "cover": 18980.53125,
+          "no order": 0.0,
+          "dynamic programming": 41573.8125
+        },
+        "spend": 30400,
+        "utilization": 0.9743589743589743,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          8,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.0018100999877788126,
+        "spend": 30400,
+        "served": 104,
+        "fill": 0.6624203821656051,
+        "contribution": 163988
+      }
+    },
+    {
+      "seed": 22023,
+      "lead": 5,
+      "budget": 41900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006070000003091991,
+      "truth": 325,
+      "absolute_error": 142.28550609432963,
+      "signed_error": 0.4706583243585216,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        "seconds": 0.0002429000160191208,
+        "spend": 40800,
+        "served": 161,
+        "fill": 0.49538461538461537,
+        "contribution": 175900
+      },
+      "greedy": {
+        "units": [
+          2,
+          0,
+          16,
+          0,
+          12,
+          0
+        ],
+        "seconds": 0.00012769998284056783,
+        "spend": 41200,
+        "served": 167,
+        "fill": 0.5138461538461538,
+        "contribution": 182584
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 41900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.002032299991697073,
+        "objective_value": 45346.3125,
+        "candidate_values": {
+          "greedy": 44190.09375,
+          "cover": 30107.09375,
+          "no order": 0.0,
+          "dynamic programming": 45346.3125
+        },
+        "spend": 41600,
+        "utilization": 0.9928400954653938,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          14,
+          6,
+          8,
+          0
+        ],
+        "seconds": 0.002132599998731166,
+        "spend": 41600,
+        "served": 159,
+        "fill": 0.48923076923076925,
+        "contribution": 172496
+      }
+    },
+    {
+      "seed": 22024,
+      "lead": 3,
+      "budget": 25300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006515300017781556,
+      "truth": 213,
+      "absolute_error": 120.7026172026172,
+      "signed_error": 53.98399123399123,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 25300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015106999780982733,
+        "objective_value": 28631.84375,
+        "candidate_values": {
+          "greedy": 28631.84375,
+          "cover": 4973.78125,
+          "no order": 0.0,
+          "dynamic programming": 28631.84375
+        },
+        "spend": 23400,
+        "utilization": 0.924901185770751,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          18,
+          0,
+          0
+        ],
+        "seconds": 0.0016233999922405928,
+        "spend": 23400,
+        "served": 138,
+        "fill": 0.647887323943662,
+        "contribution": 157664
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          18,
+          0,
+          0
+        ],
+        "seconds": 0.00012310000602155924,
+        "spend": 23400,
+        "served": 138,
+        "fill": 0.647887323943662,
+        "contribution": 157664
+      },
+      "cover": {
+        "units": [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00021850000484846532,
+        "spend": 24000,
+        "served": 133,
+        "fill": 0.6244131455399061,
+        "contribution": 132988
+      }
+    },
+    {
+      "seed": 22025,
+      "lead": 4,
+      "budget": 15200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007489400013582781,
+      "truth": 326,
+      "absolute_error": 120.20976082740789,
+      "signed_error": -26.123787976729158,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        "seconds": 0.0003012999950442463,
+        "spend": 14000,
+        "served": 111,
+        "fill": 0.34049079754601225,
+        "contribution": 100360
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "seconds": 0.00012530002277344465,
+        "spend": 11000,
+        "served": 114,
+        "fill": 0.3496932515337423,
+        "contribution": 112216
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 15200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014208999928086996,
+        "objective_value": 13880.75,
+        "candidate_values": {
+          "greedy": 13880.75,
+          "cover": 2083.34375,
+          "no order": 0.0,
+          "dynamic programming": 13880.75
+        },
+        "spend": 11000,
+        "utilization": 0.7236842105263158,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "seconds": 0.0015555999998468906,
+        "spend": 11000,
+        "served": 114,
+        "fill": 0.3496932515337423,
+        "contribution": 112216
+      }
+    },
+    {
+      "seed": 22026,
+      "lead": 6,
+      "budget": 36400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006759400013834238,
+      "truth": 240,
+      "absolute_error": 175.58893886263908,
+      "signed_error": 83.12075570480076,
+      "cover": {
+        "units": [
+          2,
+          0,
+          0,
+          6,
+          32,
+          5
+        ],
+        "seconds": 0.00024240001221187413,
+        "spend": 36200,
+        "served": 169,
+        "fill": 0.7041666666666667,
+        "contribution": 143136
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 36400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017643000173848122,
+        "objective_value": 23575.1875,
+        "candidate_values": {
+          "greedy": 23575.1875,
+          "cover": 15146.03125,
+          "no order": 0.0,
+          "dynamic programming": 23575.1875
+        },
+        "spend": 36400,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          14,
+          0,
+          2,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.0018596999871078879,
+        "spend": 36400,
+        "served": 133,
+        "fill": 0.5541666666666667,
+        "contribution": 133576
+      },
+      "greedy": {
+        "units": [
+          14,
+          0,
+          2,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.00012599999899975955,
+        "spend": 36400,
+        "served": 133,
+        "fill": 0.5541666666666667,
+        "contribution": 133576
+      }
+    },
+    {
+      "seed": 22027,
+      "lead": 6,
+      "budget": 34300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006471100001363084,
+      "truth": 288,
+      "absolute_error": 250.65039682539683,
+      "signed_error": 96.79484126984129,
+      "greedy": {
+        "units": [
+          0,
+          14,
+          0,
+          0,
+          8,
+          0
+        ],
+        "seconds": 0.00013930001296103,
+        "spend": 30600,
+        "served": 178,
+        "fill": 0.6180555555555556,
+        "contribution": 157872
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 34300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017711000109557062,
+        "objective_value": 31635.53125,
+        "candidate_values": {
+          "greedy": 26328.53125,
+          "cover": 31635.53125,
+          "no order": 0.0,
+          "dynamic programming": 31635.53125
+        },
+        "spend": 32600,
+        "utilization": 0.9504373177842566,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          2,
+          0,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.001877599977888167,
+        "spend": 32600,
+        "served": 182,
+        "fill": 0.6319444444444444,
+        "contribution": 165216
+      },
+      "cover": {
+        "units": [
+          0,
+          2,
+          0,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.00023990002227947116,
+        "spend": 32600,
+        "served": 182,
+        "fill": 0.6319444444444444,
+        "contribution": 165216
+      }
+    },
+    {
+      "seed": 22028,
+      "lead": 4,
+      "budget": 31600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006402700004400685,
+      "truth": 139,
+      "absolute_error": 107.86927534063757,
+      "signed_error": 40.98257003133165,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 31600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015254000027198344,
+        "objective_value": 35597.71875,
+        "candidate_values": {
+          "greedy": 35597.71875,
+          "cover": 29794.15625,
+          "no order": 0.0,
+          "dynamic programming": 35597.71875
+        },
+        "spend": 30400,
+        "utilization": 0.9620253164556962,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          7,
+          8,
+          0,
+          18,
+          7
+        ],
+        "seconds": 0.0016317999979946762,
+        "spend": 30400,
+        "served": 98,
+        "fill": 0.7050359712230215,
+        "contribution": 65636
+      },
+      "greedy": {
+        "units": [
+          0,
+          7,
+          8,
+          0,
+          18,
+          7
+        ],
+        "seconds": 0.00011570000788196921,
+        "spend": 30400,
+        "served": 98,
+        "fill": 0.7050359712230215,
+        "contribution": 65636
+      },
+      "cover": {
+        "units": [
+          0,
+          7,
+          0,
+          0,
+          27,
+          21
+        ],
+        "seconds": 0.00022360001457855105,
+        "spend": 30300,
+        "served": 112,
+        "fill": 0.8057553956834532,
+        "contribution": 69504
+      }
+    },
+    {
+      "seed": 22029,
+      "lead": 4,
+      "budget": 14000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006371100025717169,
+      "truth": 310,
+      "absolute_error": 127.44936974789915,
+      "signed_error": -52.779481792717085,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 14000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014365000242833048,
+        "objective_value": 10850.15625,
+        "candidate_values": {
+          "greedy": 10850.15625,
+          "cover": 10850.15625,
+          "no order": 0.0,
+          "dynamic programming": 10850.15625
+        },
+        "spend": 13700,
+        "utilization": 0.9785714285714285,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.0015635000017937273,
+        "spend": 13700,
+        "served": 163,
+        "fill": 0.5258064516129032,
+        "contribution": 132192
+      },
+      "greedy": {
+        "units": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.00012340000830590725,
+        "spend": 13700,
+        "served": 163,
+        "fill": 0.5258064516129032,
+        "contribution": 132192
+      },
+      "cover": {
+        "units": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.0002196999848820269,
+        "spend": 13700,
+        "served": 163,
+        "fill": 0.5258064516129032,
+        "contribution": 132192
+      }
+    },
+    {
+      "seed": 22030,
+      "lead": 3,
+      "budget": 45900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007066799997119233,
+      "truth": 218,
+      "absolute_error": 149.31227666359246,
+      "signed_error": 36.61674488977122,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          16,
+          0,
+          16,
+          12
+        ],
+        "seconds": 0.00017210000078193843,
+        "spend": 44800,
+        "served": 160,
+        "fill": 0.7339449541284404,
+        "contribution": 181036
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 45900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018082000024151057,
+        "objective_value": 51899.625,
+        "candidate_values": {
+          "greedy": 51899.625,
+          "cover": 40407.8125,
+          "no order": 0.0,
+          "dynamic programming": 51899.625
+        },
+        "spend": 44800,
+        "utilization": 0.9760348583877996,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          16,
+          0,
+          16,
+          12
+        ],
+        "seconds": 0.001916099980007857,
+        "spend": 44800,
+        "served": 160,
+        "fill": 0.7339449541284404,
+        "contribution": 181036
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          16,
+          4,
+          0,
+          12
+        ],
+        "seconds": 0.00022990000434219837,
+        "spend": 42400,
+        "served": 164,
+        "fill": 0.7522935779816514,
+        "contribution": 182224
+      }
+    },
+    {
+      "seed": 22031,
+      "lead": 5,
+      "budget": 47300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00652350002201274,
+      "truth": 242,
+      "absolute_error": 100.30111066179933,
+      "signed_error": -2.9389102773607716,
+      "cover": {
+        "units": [
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0002683000057004392,
+        "spend": 43200,
+        "served": 177,
+        "fill": 0.731404958677686,
+        "contribution": 236028
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 47300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0019613000040408224,
+        "objective_value": 36699.625,
+        "candidate_values": {
+          "greedy": 36699.625,
+          "cover": 6658.0625,
+          "no order": 0.0,
+          "dynamic programming": 36699.625
+        },
+        "spend": 45200,
+        "utilization": 0.9556025369978859,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          15,
+          0,
+          7,
+          6,
+          6
+        ],
+        "seconds": 0.0020637999987229705,
+        "spend": 45200,
+        "served": 190,
+        "fill": 0.7851239669421488,
+        "contribution": 262232
+      },
+      "greedy": {
+        "units": [
+          0,
+          15,
+          0,
+          7,
+          6,
+          6
+        ],
+        "seconds": 0.0001230000052601099,
+        "spend": 45200,
+        "served": 190,
+        "fill": 0.7851239669421488,
+        "contribution": 262232
+      }
+    },
+    {
+      "seed": 22032,
+      "lead": 2,
+      "budget": 27900,
+      "accepted": {
+        "21": true,
+        "28": false,
+        "35": false
+      },
+      "exclusions": {
+        "P2": [
+          "Only 27 of 28 required in-stock days."
+        ]
+      }
+    },
+    {
+      "seed": 22033,
+      "lead": 3,
+      "budget": 30700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.005932800006121397,
+      "truth": 203,
+      "absolute_error": 125.38162839870157,
+      "signed_error": 26.91047976413831,
+      "greedy": {
+        "units": [
+          0,
+          10,
+          18,
+          9,
+          0,
+          0
+        ],
+        "seconds": 0.00014289998216554523,
+        "spend": 30700,
+        "served": 114,
+        "fill": 0.5615763546798029,
+        "contribution": 135488
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 30700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016521999787073582,
+        "objective_value": 43206.5625,
+        "candidate_values": {
+          "greedy": 43206.5625,
+          "cover": 19528.71875,
+          "no order": 0.0,
+          "dynamic programming": 43206.5625
+        },
+        "spend": 30700,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          10,
+          18,
+          9,
+          0,
+          0
+        ],
+        "seconds": 0.001757299993187189,
+        "spend": 30700,
+        "served": 114,
+        "fill": 0.5615763546798029,
+        "contribution": 135488
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ],
+        "seconds": 0.00022339998395182192,
+        "spend": 29400,
+        "served": 109,
+        "fill": 0.5369458128078818,
+        "contribution": 130380
+      }
+    },
+    {
+      "seed": 22034,
+      "lead": 6,
+      "budget": 39700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0058794000069610775,
+      "truth": 225,
+      "absolute_error": 125.79478107032287,
+      "signed_error": 17.903582485625826,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          18,
+          8
+        ],
+        "seconds": 0.00013010000111535192,
+        "spend": 38200,
+        "served": 98,
+        "fill": 0.43555555555555553,
+        "contribution": 75964
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 39700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014565000019501895,
+        "objective_value": 35195.1875,
+        "candidate_values": {
+          "greedy": 35195.1875,
+          "cover": 28312.0,
+          "no order": 0.0,
+          "dynamic programming": 35195.1875
+        },
+        "spend": 38200,
+        "utilization": 0.9622166246851386,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          18,
+          8
+        ],
+        "seconds": 0.0015473999956157058,
+        "spend": 38200,
+        "served": 98,
+        "fill": 0.43555555555555553,
+        "contribution": 75964
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        "seconds": 0.000221800000872463,
+        "spend": 36000,
+        "served": 98,
+        "fill": 0.43555555555555553,
+        "contribution": 76020
+      }
+    },
+    {
+      "seed": 22035,
+      "lead": 2,
+      "budget": 48100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0059139999793842435,
+      "truth": 223,
+      "absolute_error": 95.98797136216145,
+      "signed_error": -40.37419007728977,
+      "cover": {
+        "units": [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00024590000975877047,
+        "spend": 43200,
+        "served": 91,
+        "fill": 0.4080717488789238,
+        "contribution": 56196
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          36,
+          0,
+          8
+        ],
+        "seconds": 0.00011670001549646258,
+        "spend": 47200,
+        "served": 111,
+        "fill": 0.4977578475336323,
+        "contribution": 106044
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 48100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015371000044979155,
+        "objective_value": 38306.875,
+        "candidate_values": {
+          "greedy": 37774.46875,
+          "cover": 6879.5,
+          "no order": 0.0,
+          "dynamic programming": 38306.875
+        },
+        "spend": 44800,
+        "utilization": 0.9313929313929314,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          6,
+          18,
+          0,
+          8
+        ],
+        "seconds": 0.0016310999926645309,
+        "spend": 44800,
+        "served": 98,
+        "fill": 0.43946188340807174,
+        "contribution": 90420
+      }
+    },
+    {
+      "seed": 22036,
+      "lead": 4,
+      "budget": 30200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006645200017374009,
+      "truth": 144,
+      "absolute_error": 120.10873283598025,
+      "signed_error": 26.319791674446016,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 30200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017364999803248793,
+        "objective_value": 23812.15625,
+        "candidate_values": {
+          "greedy": 23812.15625,
+          "cover": 19237.28125,
+          "no order": 0.0,
+          "dynamic programming": 23812.15625
+        },
+        "spend": 26200,
+        "utilization": 0.8675496688741722,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          6,
+          0,
+          5,
+          0,
+          9,
+          0
+        ],
+        "seconds": 0.0018376999942120165,
+        "spend": 26200,
+        "served": 100,
+        "fill": 0.6944444444444444,
+        "contribution": 97940
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ],
+        "seconds": 0.00022349998471327126,
+        "spend": 25500,
+        "served": 99,
+        "fill": 0.6875,
+        "contribution": 94848
+      },
+      "greedy": {
+        "units": [
+          6,
+          0,
+          5,
+          0,
+          9,
+          0
+        ],
+        "seconds": 0.00010770000517368317,
+        "spend": 26200,
+        "served": 100,
+        "fill": 0.6944444444444444,
+        "contribution": 97940
+      }
+    },
+    {
+      "seed": 22037,
+      "lead": 5,
+      "budget": 17500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0067257999908179045,
+      "truth": 337,
+      "absolute_error": 155.10446724920408,
+      "signed_error": -23.942980916665114,
+      "greedy": {
+        "units": [
+          9,
+          0,
+          0,
+          0,
+          4,
+          12
+        ],
+        "seconds": 0.00014869999722577631,
+        "spend": 17300,
+        "served": 198,
+        "fill": 0.5875370919881305,
+        "contribution": 287444
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          7,
+          3,
+          2,
+          0
+        ],
+        "seconds": 0.0002389000146649778,
+        "spend": 16200,
+        "served": 184,
+        "fill": 0.5459940652818991,
+        "contribution": 259860
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 17500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015256000042427331,
+        "objective_value": 29566.3125,
+        "candidate_values": {
+          "greedy": 29566.3125,
+          "cover": 11474.96875,
+          "no order": 0.0,
+          "dynamic programming": 29566.3125
+        },
+        "spend": 17300,
+        "utilization": 0.9885714285714285,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          9,
+          0,
+          0,
+          0,
+          4,
+          12
+        ],
+        "seconds": 0.0016309000202454627,
+        "spend": 17300,
+        "served": 198,
+        "fill": 0.5875370919881305,
+        "contribution": 287444
+      }
+    },
+    {
+      "seed": 22038,
+      "lead": 4,
+      "budget": 31600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00607750000199303,
+      "truth": 190,
+      "absolute_error": 91.29364931433896,
+      "signed_error": 45.50954599920117,
+      "cover": {
+        "units": [
+          16,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00024009999469853938,
+        "spend": 30400,
+        "served": 160,
+        "fill": 0.8421052631578947,
+        "contribution": 184932
+      },
+      "greedy": {
+        "units": [
+          0,
+          18,
+          6,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00010560001828707755,
+        "spend": 31200,
+        "served": 171,
+        "fill": 0.9,
+        "contribution": 194564
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 31600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0013983999961055815,
+        "objective_value": 19267.5,
+        "candidate_values": {
+          "greedy": 19267.5,
+          "cover": 10950.71875,
+          "no order": 0.0,
+          "dynamic programming": 19267.5
+        },
+        "spend": 31200,
+        "utilization": 0.9873417721518988,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          18,
+          6,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0014931000187061727,
+        "spend": 31200,
+        "served": 171,
+        "fill": 0.9,
+        "contribution": 194564
+      }
+    },
+    {
+      "seed": 22039,
+      "lead": 7,
+      "budget": 18900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0064888000197242945,
+      "truth": 387,
+      "absolute_error": 224.08879397549734,
+      "signed_error": -74.98149750852349,
+      "cover": {
+        "units": [
+          6,
+          16,
+          0,
+          2,
+          0,
+          0
+        ],
+        "seconds": 0.00026950001483783126,
+        "spend": 18200,
+        "served": 158,
+        "fill": 0.4082687338501292,
+        "contribution": 113968
+      },
+      "greedy": {
+        "units": [
+          0,
+          16,
+          0,
+          2,
+          14,
+          0
+        ],
+        "seconds": 0.00013259999104775488,
+        "spend": 18600,
+        "served": 155,
+        "fill": 0.4005167958656331,
+        "contribution": 107056
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 18900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017585000023245811,
+        "objective_value": 35966.0625,
+        "candidate_values": {
+          "greedy": 35966.0625,
+          "cover": 30884.0,
+          "no order": 0.0,
+          "dynamic programming": 35966.0625
+        },
+        "spend": 18600,
+        "utilization": 0.9841269841269841,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          16,
+          0,
+          2,
+          14,
+          0
+        ],
+        "seconds": 0.0018706999835558236,
+        "spend": 18600,
+        "served": 155,
+        "fill": 0.4005167958656331,
+        "contribution": 107056
+      }
+    },
+    {
+      "seed": 22040,
+      "lead": 4,
+      "budget": 48900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006388499983586371,
+      "truth": 197,
+      "absolute_error": 124.33767899138284,
+      "signed_error": 67.062122812557,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 48900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0019063999934587628,
+        "objective_value": 50475.5,
+        "candidate_values": {
+          "greedy": 50475.5,
+          "cover": 37153.6875,
+          "no order": 0.0,
+          "dynamic programming": 50475.5
+        },
+        "spend": 48000,
+        "utilization": 0.9815950920245399,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          12,
+          0,
+          12,
+          32,
+          0
+        ],
+        "seconds": 0.002007300005061552,
+        "spend": 48000,
+        "served": 134,
+        "fill": 0.6802030456852792,
+        "contribution": 91520
+      },
+      "cover": {
+        "units": [
+          8,
+          0,
+          0,
+          4,
+          32,
+          0
+        ],
+        "seconds": 0.00022300001000985503,
+        "spend": 48800,
+        "served": 142,
+        "fill": 0.7208121827411168,
+        "contribution": 94476
+      },
+      "greedy": {
+        "units": [
+          0,
+          12,
+          0,
+          12,
+          32,
+          0
+        ],
+        "seconds": 0.0001247999898623675,
+        "spend": 48000,
+        "served": 134,
+        "fill": 0.6802030456852792,
+        "contribution": 91520
+      }
+    },
+    {
+      "seed": 22041,
+      "lead": 5,
+      "budget": 42500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005918499984545633,
+      "truth": 241,
+      "absolute_error": 150.1817321523204,
+      "signed_error": 0.8981376334317446,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 42500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001584000012371689,
+        "objective_value": 37263.78125,
+        "candidate_values": {
+          "greedy": 37263.78125,
+          "cover": 23366.1875,
+          "no order": 0.0,
+          "dynamic programming": 37263.78125
+        },
+        "spend": 42000,
+        "utilization": 0.9882352941176471,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          10,
+          9,
+          15,
+          8,
+          0,
+          0
+        ],
+        "seconds": 0.001677299995208159,
+        "spend": 42000,
+        "served": 163,
+        "fill": 0.6763485477178424,
+        "contribution": 214160
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          2,
+          16,
+          0
+        ],
+        "seconds": 0.00021860000560991466,
+        "spend": 41000,
+        "served": 149,
+        "fill": 0.6182572614107884,
+        "contribution": 195360
+      },
+      "greedy": {
+        "units": [
+          10,
+          9,
+          15,
+          8,
+          0,
+          0
+        ],
+        "seconds": 0.00011250001261942089,
+        "spend": 42000,
+        "served": 163,
+        "fill": 0.6763485477178424,
+        "contribution": 214160
+      }
+    },
+    {
+      "seed": 22042,
+      "lead": 2,
+      "budget": 14600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006500499992398545,
+      "truth": 269,
+      "absolute_error": 183.71354129741226,
+      "signed_error": -57.04579936192839,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 14600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017074999923352152,
+        "objective_value": 30381.9375,
+        "candidate_values": {
+          "greedy": 27369.4375,
+          "cover": 27369.4375,
+          "no order": 0.0,
+          "dynamic programming": 30381.9375
+        },
+        "spend": 13800,
+        "utilization": 0.9452054794520548,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          4,
+          14,
+          0,
+          0
+        ],
+        "seconds": 0.0018059999856632203,
+        "spend": 13800,
+        "served": 115,
+        "fill": 0.4275092936802974,
+        "contribution": 150936
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.00022560000070370734,
+        "spend": 11200,
+        "served": 117,
+        "fill": 0.4349442379182156,
+        "contribution": 154640
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.00011600001016631722,
+        "spend": 11200,
+        "served": 117,
+        "fill": 0.4349442379182156,
+        "contribution": 154640
+      }
+    },
+    {
+      "seed": 22043,
+      "lead": 2,
+      "budget": 36600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006278099986957386,
+      "truth": 190,
+      "absolute_error": 88.13850038850039,
+      "signed_error": 17.436313686313692,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 36600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017293000128120184,
+        "objective_value": 21506.0625,
+        "candidate_values": {
+          "greedy": 21344.8125,
+          "cover": 14375.15625,
+          "no order": 0.0,
+          "dynamic programming": 21506.0625
+        },
+        "spend": 33900,
+        "utilization": 0.9262295081967213,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          0,
+          0,
+          0,
+          9,
+          4
+        ],
+        "seconds": 0.0018278999777976424,
+        "spend": 33900,
+        "served": 125,
+        "fill": 0.6578947368421053,
+        "contribution": 157100
+      },
+      "cover": {
+        "units": [
+          0,
+          18,
+          0,
+          0,
+          0,
+          16
+        ],
+        "seconds": 0.00022399998852051795,
+        "spend": 34600,
+        "served": 143,
+        "fill": 0.7526315789473684,
+        "contribution": 164376
+      },
+      "greedy": {
+        "units": [
+          0,
+          3,
+          0,
+          0,
+          9,
+          16
+        ],
+        "seconds": 0.0001092999882530421,
+        "spend": 35800,
+        "served": 128,
+        "fill": 0.6736842105263158,
+        "contribution": 158188
+      }
+    },
+    {
+      "seed": 22044,
+      "lead": 3,
+      "budget": 37700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006918200000654906,
+      "truth": 247,
+      "absolute_error": 127.99144543107391,
+      "signed_error": -13.989712214170419,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          12,
+          3,
+          0
+        ],
+        "seconds": 0.0002606000052765012,
+        "spend": 36300,
+        "served": 176,
+        "fill": 0.7125506072874493,
+        "contribution": 229508
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 37700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016812999965623021,
+        "objective_value": 29948.875,
+        "candidate_values": {
+          "greedy": 28560.15625,
+          "cover": 17161.0,
+          "no order": 0.0,
+          "dynamic programming": 29948.875
+        },
+        "spend": 37600,
+        "utilization": 0.9973474801061007,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          20,
+          0,
+          0,
+          4,
+          0,
+          9
+        ],
+        "seconds": 0.0017619999998714775,
+        "spend": 37600,
+        "served": 174,
+        "fill": 0.7044534412955465,
+        "contribution": 229276
+      },
+      "greedy": {
+        "units": [
+          20,
+          0,
+          0,
+          8,
+          0,
+          3
+        ],
+        "seconds": 0.0001312999811489135,
+        "spend": 33200,
+        "served": 172,
+        "fill": 0.6963562753036437,
+        "contribution": 226152
+      }
+    },
+    {
+      "seed": 22045,
+      "lead": 4,
+      "budget": 33600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0066608999914024025,
+      "truth": 214,
+      "absolute_error": 115.29771729393842,
+      "signed_error": 48.885423190951116,
+      "greedy": {
+        "units": [
+          28,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.00015140001778490841,
+        "spend": 33600,
+        "served": 171,
+        "fill": 0.7990654205607477,
+        "contribution": 197492
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 33600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015885999891906977,
+        "objective_value": 52219.34375,
+        "candidate_values": {
+          "greedy": 52219.34375,
+          "cover": 52219.34375,
+          "no order": 0.0,
+          "dynamic programming": 52219.34375
+        },
+        "spend": 33600,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          28,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.0016876000154297799,
+        "spend": 33600,
+        "served": 171,
+        "fill": 0.7990654205607477,
+        "contribution": 197492
+      },
+      "cover": {
+        "units": [
+          28,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        "seconds": 0.00025510002160444856,
+        "spend": 33600,
+        "served": 171,
+        "fill": 0.7990654205607477,
+        "contribution": 197492
+      }
+    },
+    {
+      "seed": 22046,
+      "lead": 4,
+      "budget": 14400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006783600023481995,
+      "truth": 277,
+      "absolute_error": 125.63346127808107,
+      "signed_error": -26.60638792102207,
+      "greedy": {
+        "units": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          36
+        ],
+        "seconds": 0.0001480999926570803,
+        "spend": 14400,
+        "served": 138,
+        "fill": 0.4981949458483754,
+        "contribution": 91280
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 14400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018745000124908984,
+        "objective_value": 35627.1875,
+        "candidate_values": {
+          "greedy": 35627.1875,
+          "cover": 35627.1875,
+          "no order": 0.0,
+          "dynamic programming": 35627.1875
+        },
+        "spend": 14400,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          36
+        ],
+        "seconds": 0.001969500008272007,
+        "spend": 14400,
+        "served": 138,
+        "fill": 0.4981949458483754,
+        "contribution": 91280
+      },
+      "cover": {
+        "units": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          36
+        ],
+        "seconds": 0.0002539000124670565,
+        "spend": 14400,
+        "served": 138,
+        "fill": 0.4981949458483754,
+        "contribution": 91280
+      }
+    },
+    {
+      "seed": 22047,
+      "lead": 3,
+      "budget": 33800,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006000599998515099,
+      "truth": 268,
+      "absolute_error": 137.98204971889183,
+      "signed_error": -52.13887759940391,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 33800,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001476300007198006,
+        "objective_value": 36694.28125,
+        "candidate_values": {
+          "greedy": 36694.28125,
+          "cover": 9253.40625,
+          "no order": 0.0,
+          "dynamic programming": 36694.28125
+        },
+        "spend": 32500,
+        "utilization": 0.9615384615384616,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          12,
+          0,
+          0,
+          15,
+          0,
+          7
+        ],
+        "seconds": 0.0015724000113550574,
+        "spend": 32500,
+        "served": 110,
+        "fill": 0.41044776119402987,
+        "contribution": 110036
+      },
+      "cover": {
+        "units": [
+          0,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00021619998733513057,
+        "spend": 32400,
+        "served": 131,
+        "fill": 0.48880597014925375,
+        "contribution": 107612
+      },
+      "greedy": {
+        "units": [
+          12,
+          0,
+          0,
+          15,
+          0,
+          7
+        ],
+        "seconds": 0.00011520000407472253,
+        "spend": 32500,
+        "served": 110,
+        "fill": 0.41044776119402987,
+        "contribution": 110036
+      }
+    },
+    {
+      "seed": 22048,
+      "lead": 4,
+      "budget": 31700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0059040999913122505,
+      "truth": 134,
+      "absolute_error": 85.09449683199684,
+      "signed_error": 36.04579125829126,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          6,
+          8,
+          16
+        ],
+        "seconds": 0.00014170000213198364,
+        "spend": 30400,
+        "served": 86,
+        "fill": 0.6417910447761194,
+        "contribution": 110508
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 31700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016005999932531267,
+        "objective_value": 37440.21875,
+        "candidate_values": {
+          "greedy": 37440.21875,
+          "cover": 21167.8125,
+          "no order": 0.0,
+          "dynamic programming": 37440.21875
+        },
+        "spend": 30400,
+        "utilization": 0.9589905362776026,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          6,
+          8,
+          16
+        ],
+        "seconds": 0.0017214999825228006,
+        "spend": 30400,
+        "served": 86,
+        "fill": 0.6417910447761194,
+        "contribution": 110508
+      },
+      "cover": {
+        "units": [
+          3,
+          8,
+          0,
+          0,
+          6,
+          0
+        ],
+        "seconds": 0.00022190000163391232,
+        "spend": 31600,
+        "served": 86,
+        "fill": 0.6417910447761194,
+        "contribution": 106456
+      }
+    },
+    {
+      "seed": 22049,
+      "lead": 5,
+      "budget": 39000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005855600000359118,
+      "truth": 324,
+      "absolute_error": 190.9675735176584,
+      "signed_error": -85.01374218861484,
+      "greedy": {
+        "units": [
+          24,
+          16,
+          16,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00013929998385719955,
+        "spend": 34400,
+        "served": 186,
+        "fill": 0.5740740740740741,
+        "contribution": 222480
+      },
+      "cover": {
+        "units": [
+          8,
+          16,
+          16,
+          0,
+          8,
+          0
+        ],
+        "seconds": 0.0002339000056963414,
+        "spend": 37600,
+        "served": 178,
+        "fill": 0.5493827160493827,
+        "contribution": 194476
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 39000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017509000026620924,
+        "objective_value": 58061.15625,
+        "candidate_values": {
+          "greedy": 57873.1875,
+          "cover": 48647.65625,
+          "no order": 0.0,
+          "dynamic programming": 58061.15625
+        },
+        "spend": 38400,
+        "utilization": 0.9846153846153847,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          24,
+          8,
+          16,
+          0,
+          8,
+          0
+        ],
+        "seconds": 0.0018536999996285886,
+        "spend": 38400,
+        "served": 192,
+        "fill": 0.5925925925925926,
+        "contribution": 224460
+      }
+    },
+    {
+      "seed": 22050,
+      "lead": 7,
+      "budget": 36300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006077400001231581,
+      "truth": 483,
+      "absolute_error": 235.51393377863965,
+      "signed_error": -141.60658622423327,
+      "cover": {
+        "units": [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00024280001525767148,
+        "spend": 33600,
+        "served": 177,
+        "fill": 0.36645962732919257,
+        "contribution": 233000
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 36300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.002144900005077943,
+        "objective_value": 24349.1875,
+        "candidate_values": {
+          "greedy": 24349.1875,
+          "cover": 15179.65625,
+          "no order": 0.0,
+          "dynamic programming": 24349.1875
+        },
+        "spend": 33600,
+        "utilization": 0.9256198347107438,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          12
+        ],
+        "seconds": 0.002257799991639331,
+        "spend": 33600,
+        "served": 169,
+        "fill": 0.3498964803312629,
+        "contribution": 235944
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          12
+        ],
+        "seconds": 0.00017260000458918512,
+        "spend": 33600,
+        "served": 169,
+        "fill": 0.3498964803312629,
+        "contribution": 235944
+      }
+    },
+    {
+      "seed": 22051,
+      "lead": 1,
+      "budget": 34100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006385199987562373,
+      "truth": 127,
+      "absolute_error": 62.90660798337307,
+      "signed_error": 13.144377203170528,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 34100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017880999948829412,
+        "objective_value": 36919.71875,
+        "candidate_values": {
+          "greedy": 36919.71875,
+          "cover": 23418.46875,
+          "no order": 0.0,
+          "dynamic programming": 36919.71875
+        },
+        "spend": 32900,
+        "utilization": 0.9648093841642229,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          6,
+          0,
+          14,
+          0,
+          15
+        ],
+        "seconds": 0.0018922000017482787,
+        "spend": 32900,
+        "served": 67,
+        "fill": 0.5275590551181102,
+        "contribution": 73848
+      },
+      "greedy": {
+        "units": [
+          8,
+          6,
+          0,
+          14,
+          0,
+          15
+        ],
+        "seconds": 0.00012579999747686088,
+        "spend": 32900,
+        "served": 67,
+        "fill": 0.5275590551181102,
+        "contribution": 73848
+      },
+      "cover": {
+        "units": [
+          0,
+          12,
+          5,
+          0,
+          0,
+          3
+        ],
+        "seconds": 0.00025189999723806977,
+        "spend": 33700,
+        "served": 68,
+        "fill": 0.5354330708661418,
+        "contribution": 75464
+      }
+    },
+    {
+      "seed": 22052,
+      "lead": 2,
+      "budget": 25500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006415899988496676,
+      "truth": 343,
+      "absolute_error": 143.17976714317422,
+      "signed_error": -91.23894181782877,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 25500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015491000085603446,
+        "objective_value": 55612.46875,
+        "candidate_values": {
+          "greedy": 55612.46875,
+          "cover": 36193.71875,
+          "no order": 0.0,
+          "dynamic programming": 55612.46875
+        },
+        "spend": 25500,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          9,
+          14,
+          0,
+          0,
+          20
+        ],
+        "seconds": 0.001647400000365451,
+        "spend": 25500,
+        "served": 195,
+        "fill": 0.5685131195335277,
+        "contribution": 184292
+      },
+      "greedy": {
+        "units": [
+          0,
+          9,
+          14,
+          0,
+          0,
+          20
+        ],
+        "seconds": 0.00012589999823831022,
+        "spend": 25500,
+        "served": 195,
+        "fill": 0.5685131195335277,
+        "contribution": 184292
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          14,
+          16,
+          0,
+          4
+        ],
+        "seconds": 0.0002416999777778983,
+        "spend": 24000,
+        "served": 185,
+        "fill": 0.5393586005830904,
+        "contribution": 158432
+      }
+    },
+    {
+      "seed": 22053,
+      "lead": 4,
+      "budget": 22500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006611799995880574,
+      "truth": 460,
+      "absolute_error": 282.5414866665716,
+      "signed_error": -224.44222007950015,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 22500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016977000050246716,
+        "objective_value": 28648.53125,
+        "candidate_values": {
+          "greedy": 28648.53125,
+          "cover": 10914.0,
+          "no order": 0.0,
+          "dynamic programming": 28648.53125
+        },
+        "spend": 21700,
+        "utilization": 0.9644444444444444,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          21,
+          0,
+          10,
+          0
+        ],
+        "seconds": 0.001799300021957606,
+        "spend": 21700,
+        "served": 177,
+        "fill": 0.3847826086956522,
+        "contribution": 214444
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          21,
+          0,
+          10,
+          0
+        ],
+        "seconds": 0.00012499999138526618,
+        "spend": 21700,
+        "served": 177,
+        "fill": 0.3847826086956522,
+        "contribution": 214444
+      },
+      "cover": {
+        "units": [
+          10,
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00027730001602321863,
+        "spend": 20500,
+        "served": 162,
+        "fill": 0.3521739130434783,
+        "contribution": 190136
+      }
+    },
+    {
+      "seed": 22054,
+      "lead": 1,
+      "budget": 16700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00646569998934865,
+      "truth": 173,
+      "absolute_error": 100.50128680655826,
+      "signed_error": 61.284008150255204,
+      "cover": {
+        "units": [
+          12,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00025179999647662044,
+        "spend": 16400,
+        "served": 122,
+        "fill": 0.7052023121387283,
+        "contribution": 180428
+      },
+      "greedy": {
+        "units": [
+          0,
+          15,
+          0,
+          0,
+          8,
+          5
+        ],
+        "seconds": 0.00012740000966005027,
+        "spend": 15900,
+        "served": 118,
+        "fill": 0.6820809248554913,
+        "contribution": 180700
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 16700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016280000272672623,
+        "objective_value": 38816.0,
+        "candidate_values": {
+          "greedy": 38324.75,
+          "cover": 21110.71875,
+          "no order": 0.0,
+          "dynamic programming": 38816.0
+        },
+        "spend": 16200,
+        "utilization": 0.9700598802395209,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          15,
+          0,
+          0,
+          4,
+          10
+        ],
+        "seconds": 0.001731700001982972,
+        "spend": 16200,
+        "served": 114,
+        "fill": 0.6589595375722543,
+        "contribution": 173052
+      }
+    },
+    {
+      "seed": 22055,
+      "lead": 7,
+      "budget": 29400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00650720001431182,
+      "truth": 237,
+      "absolute_error": 179.44257229918995,
+      "signed_error": 95.55640567037625,
+      "cover": {
+        "units": [
+          6,
+          0,
+          0,
+          16,
+          9,
+          0
+        ],
+        "seconds": 0.0002534999803174287,
+        "spend": 27200,
+        "served": 202,
+        "fill": 0.8523206751054853,
+        "contribution": 274772
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 29400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016755000106059015,
+        "objective_value": 41024.28125,
+        "candidate_values": {
+          "greedy": 40080.875,
+          "cover": 31645.5,
+          "no order": 0.0,
+          "dynamic programming": 41024.28125
+        },
+        "spend": 27800,
+        "utilization": 0.9455782312925171,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          12,
+          0,
+          0,
+          10,
+          0,
+          12
+        ],
+        "seconds": 0.001775600016117096,
+        "spend": 27800,
+        "served": 208,
+        "fill": 0.8776371308016878,
+        "contribution": 284336
+      },
+      "greedy": {
+        "units": [
+          6,
+          0,
+          0,
+          14,
+          0,
+          18
+        ],
+        "seconds": 0.00012569999671541154,
+        "spend": 28600,
+        "served": 218,
+        "fill": 0.919831223628692,
+        "contribution": 303096
+      }
+    },
+    {
+      "seed": 22056,
+      "lead": 5,
+      "budget": 13400,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006311999983154237,
+      "truth": 308,
+      "absolute_error": 189.38778008778007,
+      "signed_error": 56.26930006930005,
+      "cover": {
+        "units": [
+          0,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00024080000002868474,
+        "spend": 11700,
+        "served": 184,
+        "fill": 0.5974025974025974,
+        "contribution": 116828
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00012829998740926385,
+        "spend": 11200,
+        "served": 183,
+        "fill": 0.5941558441558441,
+        "contribution": 127220
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 13400,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001559700001962483,
+        "objective_value": 12179.5625,
+        "candidate_values": {
+          "greedy": 11186.53125,
+          "cover": 886.09375,
+          "no order": 0.0,
+          "dynamic programming": 12179.5625
+        },
+        "spend": 13000,
+        "utilization": 0.9701492537313433,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          6,
+          2,
+          0,
+          0
+        ],
+        "seconds": 0.001654499996220693,
+        "spend": 13000,
+        "served": 183,
+        "fill": 0.5941558441558441,
+        "contribution": 128228
+      }
+    },
+    {
+      "seed": 22057,
+      "lead": 2,
+      "budget": 40300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006217199988896027,
+      "truth": 124,
+      "absolute_error": 80.37604908196211,
+      "signed_error": 40.7673262632746,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 40300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018490999937057495,
+        "objective_value": 43313.96875,
+        "candidate_values": {
+          "greedy": 42717.65625,
+          "cover": 29449.1875,
+          "no order": 0.0,
+          "dynamic programming": 43313.96875
+        },
+        "spend": 40000,
+        "utilization": 0.9925558312655087,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          12,
+          18,
+          4,
+          4,
+          0,
+          2
+        ],
+        "seconds": 0.0019477999885566533,
+        "spend": 40000,
+        "served": 90,
+        "fill": 0.7258064516129032,
+        "contribution": 107664
+      },
+      "cover": {
+        "units": [
+          0,
+          18,
+          0,
+          0,
+          15,
+          6
+        ],
+        "seconds": 0.00022650000755675137,
+        "spend": 39000,
+        "served": 92,
+        "fill": 0.7419354838709677,
+        "contribution": 105108
+      },
+      "greedy": {
+        "units": [
+          12,
+          18,
+          4,
+          8,
+          0,
+          0
+        ],
+        "seconds": 0.00016820000018924475,
+        "spend": 37800,
+        "served": 88,
+        "fill": 0.7096774193548387,
+        "contribution": 105168
+      }
+    },
+    {
+      "seed": 22058,
+      "lead": 1,
+      "budget": 28100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006729599990649149,
+      "truth": 150,
+      "absolute_error": 90.06772844272845,
+      "signed_error": 16.373179570547993,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 28100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001528099994175136,
+        "objective_value": 17358.09375,
+        "candidate_values": {
+          "greedy": 17358.09375,
+          "cover": 12080.1875,
+          "no order": 0.0,
+          "dynamic programming": 17358.09375
+        },
+        "spend": 27600,
+        "utilization": 0.9822064056939501,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12
+        ],
+        "seconds": 0.0016331999795511365,
+        "spend": 27600,
+        "served": 83,
+        "fill": 0.5533333333333333,
+        "contribution": 75252
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          7,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.0002209999947808683,
+        "spend": 26400,
+        "served": 88,
+        "fill": 0.5866666666666667,
+        "contribution": 78324
+      },
+      "greedy": {
+        "units": [
+          2,
+          7,
+          0,
+          2,
+          0,
+          12
+        ],
+        "seconds": 0.00011610001092776656,
+        "spend": 27600,
+        "served": 83,
+        "fill": 0.5533333333333333,
+        "contribution": 75252
+      }
+    },
+    {
+      "seed": 22059,
+      "lead": 6,
+      "budget": 18000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006189599982462823,
+      "truth": 263,
+      "absolute_error": 129.15670995670996,
+      "signed_error": -11.807359307359311,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 18000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001785200001904741,
+        "objective_value": 25400.59375,
+        "candidate_values": {
+          "greedy": 25031.96875,
+          "cover": 13822.0625,
+          "no order": 0.0,
+          "dynamic programming": 25400.59375
+        },
+        "spend": 16900,
+        "utilization": 0.9388888888888889,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          6,
+          15,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.001895399997010827,
+        "spend": 16900,
+        "served": 103,
+        "fill": 0.3916349809885932,
+        "contribution": 138080
+      },
+      "cover": {
+        "units": [
+          8,
+          6,
+          0,
+          0,
+          0,
+          5
+        ],
+        "seconds": 0.00025770001229830086,
+        "spend": 17400,
+        "served": 93,
+        "fill": 0.35361216730038025,
+        "contribution": 122656
+      },
+      "greedy": {
+        "units": [
+          0,
+          12,
+          15,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00013390000094659626,
+        "spend": 15300,
+        "served": 99,
+        "fill": 0.376425855513308,
+        "contribution": 136440
+      }
+    },
+    {
+      "seed": 22060,
+      "lead": 4,
+      "budget": 32200,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0059547000273596495,
+      "truth": 184,
+      "absolute_error": 116.53879045480147,
+      "signed_error": 74.82039073207444,
+      "cover": {
+        "units": [
+          0,
+          30,
+          2,
+          0,
+          0,
+          3
+        ],
+        "seconds": 0.0002657999866642058,
+        "spend": 32200,
+        "served": 152,
+        "fill": 0.8260869565217391,
+        "contribution": 143980
+      },
+      "greedy": {
+        "units": [
+          16,
+          12,
+          0,
+          4,
+          8,
+          0
+        ],
+        "seconds": 0.0001269000058528036,
+        "spend": 31200,
+        "served": 138,
+        "fill": 0.75,
+        "contribution": 135664
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 32200,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015050999936647713,
+        "objective_value": 27419.0,
+        "candidate_values": {
+          "greedy": 26949.09375,
+          "cover": 13408.25,
+          "no order": 0.0,
+          "dynamic programming": 27419.0
+        },
+        "spend": 31600,
+        "utilization": 0.9813664596273292,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          0,
+          0,
+          4,
+          16,
+          0
+        ],
+        "seconds": 0.0016025000077206641,
+        "spend": 31600,
+        "served": 126,
+        "fill": 0.6847826086956522,
+        "contribution": 130940
+      }
+    },
+    {
+      "seed": 22061,
+      "lead": 1,
+      "budget": 14000,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006530100014060736,
+      "truth": 134,
+      "absolute_error": 134.37141021691107,
+      "signed_error": 68.96634349605488,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 14000,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015651999856345356,
+        "objective_value": 17192.0625,
+        "candidate_values": {
+          "greedy": 17192.0625,
+          "cover": 6590.46875,
+          "no order": 0.0,
+          "dynamic programming": 17192.0625
+        },
+        "spend": 13000,
+        "utilization": 0.9285714285714286,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          7,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        "seconds": 0.001671799982432276,
+        "spend": 13000,
+        "served": 77,
+        "fill": 0.5746268656716418,
+        "contribution": 62476
+      },
+      "greedy": {
+        "units": [
+          7,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        "seconds": 0.00013190001482143998,
+        "spend": 13000,
+        "served": 77,
+        "fill": 0.5746268656716418,
+        "contribution": 62476
+      },
+      "cover": {
+        "units": [
+          0,
+          5,
+          0,
+          4,
+          0,
+          0
+        ],
+        "seconds": 0.0002400000230409205,
+        "spend": 13700,
+        "served": 82,
+        "fill": 0.6119402985074627,
+        "contribution": 66528
+      }
+    },
+    {
+      "seed": 22062,
+      "lead": 1,
+      "budget": 35700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0068008000089321285,
+      "truth": 184,
+      "absolute_error": 92.6424225887299,
+      "signed_error": 58.58254863915007,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 35700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001658499997574836,
+        "objective_value": 51414.34375,
+        "candidate_values": {
+          "greedy": 51414.34375,
+          "cover": 9125.0625,
+          "no order": 0.0,
+          "dynamic programming": 51414.34375
+        },
+        "spend": 30600,
+        "utilization": 0.8571428571428571,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          6,
+          0,
+          0,
+          24,
+          0
+        ],
+        "seconds": 0.0017536999948788434,
+        "spend": 30600,
+        "served": 106,
+        "fill": 0.5760869565217391,
+        "contribution": 128108
+      },
+      "greedy": {
+        "units": [
+          0,
+          6,
+          0,
+          0,
+          24,
+          0
+        ],
+        "seconds": 0.00012439998681657016,
+        "spend": 30600,
+        "served": 106,
+        "fill": 0.5760869565217391,
+        "contribution": 128108
+      },
+      "cover": {
+        "units": [
+          9,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.00021200001356191933,
+        "spend": 34800,
+        "served": 120,
+        "fill": 0.6521739130434783,
+        "contribution": 125380
+      }
+    },
+    {
+      "seed": 22063,
+      "lead": 5,
+      "budget": 26300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0050829999963752925,
+      "truth": 201,
+      "absolute_error": 147.13823746793616,
+      "signed_error": 58.49964411485214,
+      "cover": {
+        "units": [
+          6,
+          42,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00025189999723806977,
+        "spend": 24000,
+        "served": 127,
+        "fill": 0.6318407960199005,
+        "contribution": 132740
+      },
+      "greedy": {
+        "units": [
+          8,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00012509999214671552,
+        "spend": 24000,
+        "served": 129,
+        "fill": 0.6417910447761194,
+        "contribution": 136292
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 26300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017695999995339662,
+        "objective_value": 63201.0625,
+        "candidate_values": {
+          "greedy": 63201.0625,
+          "cover": 61786.09375,
+          "no order": 0.0,
+          "dynamic programming": 63201.0625
+        },
+        "spend": 24000,
+        "utilization": 0.9125475285171103,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          36,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0019232000049669296,
+        "spend": 24000,
+        "served": 129,
+        "fill": 0.6417910447761194,
+        "contribution": 136292
+      }
+    },
+    {
+      "seed": 22064,
+      "lead": 6,
+      "budget": 25100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007000500016147271,
+      "truth": 220,
+      "absolute_error": 137.87399730999053,
+      "signed_error": 75.21034698182407,
+      "greedy": {
+        "units": [
+          25,
+          0,
+          6,
+          12,
+          0,
+          0
+        ],
+        "seconds": 0.00015259999781847,
+        "spend": 25000,
+        "served": 104,
+        "fill": 0.4727272727272727,
+        "contribution": 114064
+      },
+      "cover": {
+        "units": [
+          5,
+          0,
+          12,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0002334000018890947,
+        "spend": 24800,
+        "served": 93,
+        "fill": 0.42272727272727273,
+        "contribution": 96020
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 25100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0017868000140879303,
+        "objective_value": 52352.75,
+        "candidate_values": {
+          "greedy": 52352.75,
+          "cover": 32946.625,
+          "no order": 0.0,
+          "dynamic programming": 52352.75
+        },
+        "spend": 25000,
+        "utilization": 0.9960159362549801,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          25,
+          0,
+          6,
+          12,
+          0,
+          0
+        ],
+        "seconds": 0.0018903000163845718,
+        "spend": 25000,
+        "served": 104,
+        "fill": 0.4727272727272727,
+        "contribution": 114064
+      }
+    },
+    {
+      "seed": 22065,
+      "lead": 5,
+      "budget": 40500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007118400011677295,
+      "truth": 260,
+      "absolute_error": 198.9394421159127,
+      "signed_error": -26.151582598641422,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          32
+        ],
+        "seconds": 0.0001320999872405082,
+        "spend": 39600,
+        "served": 151,
+        "fill": 0.5807692307692308,
+        "contribution": 107620
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 40500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016436000005342066,
+        "objective_value": 14480.53125,
+        "candidate_values": {
+          "greedy": 14480.53125,
+          "cover": 13485.59375,
+          "no order": 0.0,
+          "dynamic programming": 14480.53125
+        },
+        "spend": 39600,
+        "utilization": 0.9777777777777777,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          32
+        ],
+        "seconds": 0.0017478000081609935,
+        "spend": 39600,
+        "served": 151,
+        "fill": 0.5807692307692308,
+        "contribution": 107620
+      },
+      "cover": {
+        "units": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          32
+        ],
+        "seconds": 0.00023559998953714967,
+        "spend": 40000,
+        "served": 161,
+        "fill": 0.6192307692307693,
+        "contribution": 104636
+      }
+    },
+    {
+      "seed": 22066,
+      "lead": 4,
+      "budget": 25700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006444900005590171,
+      "truth": 205,
+      "absolute_error": 104.19263064077306,
+      "signed_error": -5.217492260061915,
+      "greedy": {
+        "units": [
+          4,
+          24,
+          0,
+          0,
+          12,
+          0
+        ],
+        "seconds": 0.0001382000045850873,
+        "spend": 21600,
+        "served": 119,
+        "fill": 0.5804878048780487,
+        "contribution": 137028
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 25700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0016884000215213746,
+        "objective_value": 39585.5,
+        "candidate_values": {
+          "greedy": 35982.71875,
+          "cover": 36530.28125,
+          "no order": 0.0,
+          "dynamic programming": 39585.5
+        },
+        "spend": 25100,
+        "utilization": 0.9766536964980544,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          4,
+          21,
+          0,
+          0,
+          8,
+          9
+        ],
+        "seconds": 0.001786700013326481,
+        "spend": 25100,
+        "served": 120,
+        "fill": 0.5853658536585366,
+        "contribution": 138864
+      },
+      "cover": {
+        "units": [
+          8,
+          15,
+          0,
+          0,
+          12,
+          0
+        ],
+        "seconds": 0.00023060000967234373,
+        "spend": 25200,
+        "served": 114,
+        "fill": 0.5560975609756098,
+        "contribution": 135296
+      }
+    },
+    {
+      "seed": 22067,
+      "lead": 6,
+      "budget": 47600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.0064993999840226024,
+      "truth": 293,
+      "absolute_error": 168.09241007925218,
+      "signed_error": 56.57165549007655,
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          25,
+          21,
+          0
+        ],
+        "seconds": 0.00025159999495372176,
+        "spend": 46800,
+        "served": 232,
+        "fill": 0.7918088737201365,
+        "contribution": 268012
+      },
+      "greedy": {
+        "units": [
+          32,
+          0,
+          6,
+          0,
+          18,
+          0
+        ],
+        "seconds": 0.0001655000087339431,
+        "spend": 45600,
+        "served": 229,
+        "fill": 0.7815699658703071,
+        "contribution": 290192
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 47600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0019619000086095184,
+        "objective_value": 65327.125,
+        "candidate_values": {
+          "greedy": 64267.96875,
+          "cover": 25250.75,
+          "no order": 0.0,
+          "dynamic programming": 65327.125
+        },
+        "spend": 46800,
+        "utilization": 0.9831932773109243,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          32,
+          0,
+          9,
+          0,
+          12,
+          0
+        ],
+        "seconds": 0.0020671999955084175,
+        "spend": 46800,
+        "served": 226,
+        "fill": 0.7713310580204779,
+        "contribution": 288380
+      }
+    },
+    {
+      "seed": 22068,
+      "lead": 7,
+      "budget": 30500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006839699984993786,
+      "truth": 295,
+      "absolute_error": 154.34539969834088,
+      "signed_error": 30.063348416289593,
+      "cover": {
+        "units": [
+          0,
+          0,
+          4,
+          12,
+          0,
+          0
+        ],
+        "seconds": 0.00026339999749325216,
+        "spend": 30000,
+        "served": 197,
+        "fill": 0.6677966101694915,
+        "contribution": 174664
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 30500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018167999805882573,
+        "objective_value": 25370.46875,
+        "candidate_values": {
+          "greedy": 24552.8125,
+          "cover": 23474.8125,
+          "no order": 0.0,
+          "dynamic programming": 25370.46875
+        },
+        "spend": 28800,
+        "utilization": 0.9442622950819672,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          6,
+          0,
+          0,
+          12,
+          0,
+          0
+        ],
+        "seconds": 0.0019235000072512776,
+        "spend": 28800,
+        "served": 199,
+        "fill": 0.6745762711864407,
+        "contribution": 177528
+      },
+      "greedy": {
+        "units": [
+          15,
+          4,
+          0,
+          8,
+          0,
+          0
+        ],
+        "seconds": 0.00012939999578520656,
+        "spend": 29400,
+        "served": 203,
+        "fill": 0.688135593220339,
+        "contribution": 176996
+      }
+    },
+    {
+      "seed": 22069,
+      "lead": 6,
+      "budget": 26600,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.007148099975893274,
+      "truth": 316,
+      "absolute_error": 145.0141261974117,
+      "signed_error": 5.217211570511417,
+      "greedy": {
+        "units": [
+          25,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00013599998783320189,
+        "spend": 25000,
+        "served": 137,
+        "fill": 0.43354430379746833,
+        "contribution": 174528
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 26600,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014577000110875815,
+        "objective_value": 31934.84375,
+        "candidate_values": {
+          "greedy": 31934.84375,
+          "cover": 9160.625,
+          "no order": 0.0,
+          "dynamic programming": 31934.84375
+        },
+        "spend": 25000,
+        "utilization": 0.9398496240601504,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          25,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0015540999884251505,
+        "spend": 25000,
+        "served": 137,
+        "fill": 0.43354430379746833,
+        "contribution": 174528
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          6,
+          8,
+          0
+        ],
+        "seconds": 0.00022159999934956431,
+        "spend": 25600,
+        "served": 151,
+        "fill": 0.4778481012658228,
+        "contribution": 184416
+      }
+    },
+    {
+      "seed": 22070,
+      "lead": 1,
+      "budget": 26100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0065902000060305,
+      "truth": 298,
+      "absolute_error": 147.01602054543233,
+      "signed_error": -58.87611593493947,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          28,
+          20,
+          0,
+          0
+        ],
+        "seconds": 0.0001509999856352806,
+        "spend": 25200,
+        "served": 159,
+        "fill": 0.5335570469798657,
+        "contribution": 197964
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 26100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018594999855849892,
+        "objective_value": 43702.84375,
+        "candidate_values": {
+          "greedy": 43702.84375,
+          "cover": 15152.71875,
+          "no order": 0.0,
+          "dynamic programming": 43702.84375
+        },
+        "spend": 25200,
+        "utilization": 0.9655172413793104,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          28,
+          20,
+          0,
+          0
+        ],
+        "seconds": 0.001982000016141683,
+        "spend": 25200,
+        "served": 159,
+        "fill": 0.5335570469798657,
+        "contribution": 197964
+      },
+      "cover": {
+        "units": [
+          0,
+          24,
+          4,
+          0,
+          2,
+          0
+        ],
+        "seconds": 0.0002683000057004392,
+        "spend": 25800,
+        "served": 135,
+        "fill": 0.45302013422818793,
+        "contribution": 160164
+      }
+    },
+    {
+      "seed": 22071,
+      "lead": 2,
+      "budget": 34800,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.0062895999872125685,
+      "truth": 219,
+      "absolute_error": 101.52923573810874,
+      "signed_error": 45.717913801471404,
+      "greedy": {
+        "units": [
+          0,
+          0,
+          20,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00013110000872984529,
+        "spend": 34000,
+        "served": 155,
+        "fill": 0.7077625570776256,
+        "contribution": 109656
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 34800,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015584999928250909,
+        "objective_value": 17714.84375,
+        "candidate_values": {
+          "greedy": 17714.84375,
+          "cover": 3575.71875,
+          "no order": 0.0,
+          "dynamic programming": 17714.84375
+        },
+        "spend": 34000,
+        "utilization": 0.9770114942528736,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          20,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0016599000082351267,
+        "spend": 34000,
+        "served": 155,
+        "fill": 0.7077625570776256,
+        "contribution": 109656
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.00022379998699761927,
+        "spend": 26400,
+        "served": 147,
+        "fill": 0.6712328767123288,
+        "contribution": 95432
+      }
+    },
+    {
+      "seed": 22072,
+      "lead": 4,
+      "budget": 18900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006386099994415417,
+      "truth": 306,
+      "absolute_error": 170.97893006246665,
+      "signed_error": -55.42728050350002,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 18900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015835000085644424,
+        "objective_value": 32478.90625,
+        "candidate_values": {
+          "greedy": 31753.75,
+          "cover": 28043.71875,
+          "no order": 0.0,
+          "dynamic programming": 32478.90625
+        },
+        "spend": 18000,
+        "utilization": 0.9523809523809523,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          18,
+          0,
+          0,
+          5,
+          0,
+          4
+        ],
+        "seconds": 0.0016891999985091388,
+        "spend": 18000,
+        "served": 169,
+        "fill": 0.5522875816993464,
+        "contribution": 202232
+      },
+      "cover": {
+        "units": [
+          9,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        "seconds": 0.0002764999808277935,
+        "spend": 18500,
+        "served": 164,
+        "fill": 0.5359477124183006,
+        "contribution": 198880
+      },
+      "greedy": {
+        "units": [
+          27,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        "seconds": 0.0001241999852936715,
+        "spend": 17500,
+        "served": 168,
+        "fill": 0.5490196078431373,
+        "contribution": 197144
+      }
+    },
+    {
+      "seed": 22073,
+      "lead": 5,
+      "budget": 40700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.00663020001957193,
+      "truth": 371,
+      "absolute_error": 180.6741339960852,
+      "signed_error": -69.09845276674544,
+      "greedy": {
+        "units": [
+          0,
+          14,
+          27,
+          21,
+          0,
+          16
+        ],
+        "seconds": 0.00015549999079667032,
+        "spend": 40100,
+        "served": 153,
+        "fill": 0.4123989218328841,
+        "contribution": 168416
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          21,
+          8
+        ],
+        "seconds": 0.00025030001415871084,
+        "spend": 40200,
+        "served": 133,
+        "fill": 0.3584905660377358,
+        "contribution": 107712
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 40700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0018313999753445387,
+        "objective_value": 85244.75,
+        "candidate_values": {
+          "greedy": 84567.625,
+          "cover": 11726.4375,
+          "no order": 0.0,
+          "dynamic programming": 85244.75
+        },
+        "spend": 40200,
+        "utilization": 0.9877149877149877,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          14,
+          27,
+          28,
+          0,
+          0
+        ],
+        "seconds": 0.001938100002007559,
+        "spend": 40200,
+        "served": 149,
+        "fill": 0.40161725067385445,
+        "contribution": 167848
+      }
+    },
+    {
+      "seed": 22074,
+      "lead": 6,
+      "budget": 28500,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.006223100004717708,
+      "truth": 159,
+      "absolute_error": 206.75768690017728,
+      "signed_error": 149.50583776514458,
+      "greedy": {
+        "units": [
+          8,
+          0,
+          15,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.0001264000020455569,
+        "spend": 28300,
+        "served": 130,
+        "fill": 0.8176100628930818,
+        "contribution": 126536
+      },
+      "cover": {
+        "units": [
+          0,
+          0,
+          20,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.00022700001136399806,
+        "spend": 26000,
+        "served": 135,
+        "fill": 0.8490566037735849,
+        "contribution": 129188
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 28500,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014171000220812857,
+        "objective_value": 35913.125,
+        "candidate_values": {
+          "greedy": 35913.125,
+          "cover": 32280.15625,
+          "no order": 0.0,
+          "dynamic programming": 35913.125
+        },
+        "spend": 28300,
+        "utilization": 0.9929824561403509,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          8,
+          0,
+          15,
+          0,
+          16,
+          0
+        ],
+        "seconds": 0.0015124999918043613,
+        "spend": 28300,
+        "served": 130,
+        "fill": 0.8176100628930818,
+        "contribution": 126536
+      }
+    },
+    {
+      "seed": 22075,
+      "lead": 5,
+      "budget": 47100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005862499994691461,
+      "truth": 272,
+      "absolute_error": 144.9815293581395,
+      "signed_error": 20.153645496233242,
+      "greedy": {
+        "units": [
+          0,
+          40,
+          10,
+          3,
+          0,
+          0
+        ],
+        "seconds": 0.00013210001634433866,
+        "spend": 47100,
+        "served": 162,
+        "fill": 0.5955882352941176,
+        "contribution": 148136
+      },
+      "cover": {
+        "units": [
+          24,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00022280000848695636,
+        "spend": 46400,
+        "served": 139,
+        "fill": 0.5110294117647058,
+        "contribution": 95440
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 47100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0014770000125281513,
+        "objective_value": 74980.9375,
+        "candidate_values": {
+          "greedy": 74980.9375,
+          "cover": 27711.21875,
+          "no order": 0.0,
+          "dynamic programming": 74980.9375
+        },
+        "spend": 47100,
+        "utilization": 1.0,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          40,
+          10,
+          3,
+          0,
+          0
+        ],
+        "seconds": 0.0015676000039093196,
+        "spend": 47100,
+        "served": 162,
+        "fill": 0.5955882352941176,
+        "contribution": 148136
+      }
+    },
+    {
+      "seed": 22076,
+      "lead": 2,
+      "budget": 46100,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.005952799983788282,
+      "truth": 278,
+      "absolute_error": 132.98268398268397,
+      "signed_error": -75.27012987012986,
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 46100,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001979399996344,
+        "objective_value": 67563.59375,
+        "candidate_values": {
+          "greedy": 67388.6875,
+          "cover": 53546.09375,
+          "no order": 0.0,
+          "dynamic programming": 67563.59375
+        },
+        "spend": 45900,
+        "utilization": 0.9956616052060737,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          18,
+          21,
+          0,
+          4,
+          3,
+          12
+        ],
+        "seconds": 0.0020785999950021505,
+        "spend": 45900,
+        "served": 168,
+        "fill": 0.60431654676259,
+        "contribution": 255888
+      },
+      "greedy": {
+        "units": [
+          18,
+          24,
+          3,
+          4,
+          0,
+          14
+        ],
+        "seconds": 0.0001340000017080456,
+        "spend": 45300,
+        "served": 171,
+        "fill": 0.6151079136690647,
+        "contribution": 254000
+      },
+      "cover": {
+        "units": [
+          9,
+          24,
+          18,
+          0,
+          0,
+          12
+        ],
+        "seconds": 0.0002193999825976789,
+        "spend": 45900,
+        "served": 173,
+        "fill": 0.6223021582733813,
+        "contribution": 239756
+      }
+    },
+    {
+      "seed": 22077,
+      "lead": 4,
+      "budget": 32300,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.005847599997650832,
+      "truth": 170,
+      "absolute_error": 125.68473853108,
+      "signed_error": 32.71119666973326,
+      "cover": {
+        "units": [
+          0,
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.00024160000612027943,
+        "spend": 28800,
+        "served": 83,
+        "fill": 0.48823529411764705,
+        "contribution": 70740
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 32300,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001647099998081103,
+        "objective_value": 30330.59375,
+        "candidate_values": {
+          "greedy": 28540.34375,
+          "cover": 24621.71875,
+          "no order": 0.0,
+          "dynamic programming": 30330.59375
+        },
+        "spend": 31500,
+        "utilization": 0.9752321981424149,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          12,
+          0,
+          9,
+          0,
+          0
+        ],
+        "seconds": 0.0017479000089224428,
+        "spend": 31500,
+        "served": 84,
+        "fill": 0.49411764705882355,
+        "contribution": 77508
+      },
+      "greedy": {
+        "units": [
+          0,
+          15,
+          0,
+          6,
+          0,
+          0
+        ],
+        "seconds": 0.00011839999933727086,
+        "spend": 29400,
+        "served": 84,
+        "fill": 0.49411764705882355,
+        "contribution": 75708
+      }
+    },
+    {
+      "seed": 22078,
+      "lead": 7,
+      "budget": 46700,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": true
+      },
+      "exclusions": {},
+      "prepare_s": 0.008427799999481067,
+      "truth": 491,
+      "absolute_error": 218.65526291007677,
+      "signed_error": -107.42017486035459,
+      "cover": {
+        "units": [
+          2,
+          0,
+          0,
+          18,
+          0,
+          0
+        ],
+        "seconds": 0.00025699997786432505,
+        "spend": 42600,
+        "served": 160,
+        "fill": 0.3258655804480652,
+        "contribution": 138508
+      },
+      "greedy": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          16,
+          15
+        ],
+        "seconds": 0.00012549999519251287,
+        "spend": 45400,
+        "served": 169,
+        "fill": 0.34419551934826886,
+        "contribution": 168136
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 46700,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.001473800017265603,
+        "objective_value": 36077.53125,
+        "candidate_values": {
+          "greedy": 36077.53125,
+          "cover": 9089.4375,
+          "no order": 0.0,
+          "dynamic programming": 36077.53125
+        },
+        "spend": 45400,
+        "utilization": 0.9721627408993576,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          0,
+          0,
+          0,
+          0,
+          16,
+          15
+        ],
+        "seconds": 0.0015798000094946474,
+        "spend": 45400,
+        "served": 169,
+        "fill": 0.34419551934826886,
+        "contribution": 168136
+      }
+    },
+    {
+      "seed": 22079,
+      "lead": 6,
+      "budget": 15900,
+      "accepted": {
+        "21": true,
+        "28": true,
+        "35": false
+      },
+      "exclusions": {},
+      "prepare_s": 0.006515600020065904,
+      "truth": 255,
+      "absolute_error": 159.0959349593496,
+      "signed_error": 78.38861788617886,
+      "cover": {
+        "units": [
+          16,
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        "seconds": 0.00028700000257231295,
+        "spend": 13800,
+        "served": 177,
+        "fill": 0.6941176470588235,
+        "contribution": 176848
+      },
+      "status": "Optimal",
+      "diagnostics": {
+        "mode": "interactive",
+        "limit_seconds": 3.0,
+        "objective": "contribution",
+        "premium": 0,
+        "objective_unit": "incremental cents",
+        "solver_gap": null,
+        "solver_status": null,
+        "incumbent": "not returned",
+        "budget": 15900,
+        "method": "dynamic programming",
+        "termination": "complete",
+        "optimal": true,
+        "elapsed_seconds": 0.0015388000174425542,
+        "objective_value": 39565.4375,
+        "candidate_values": {
+          "greedy": 39565.4375,
+          "cover": 19781.5625,
+          "no order": 0.0,
+          "dynamic programming": 39565.4375
+        },
+        "spend": 15600,
+        "utilization": 0.9811320754716981,
+        "selected": "dynamic programming",
+        "fallback_method": null,
+        "fallback_reason": null,
+        "gap": 0.0
+      },
+      "optimizer": {
+        "units": [
+          24,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0016506000247318298,
+        "spend": 15600,
+        "served": 179,
+        "fill": 0.7019607843137254,
+        "contribution": 187824
+      },
+      "greedy": {
+        "units": [
+          24,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.0001370999962091446,
+        "spend": 15600,
+        "served": 179,
+        "fill": 0.7019607843137254,
+        "contribution": 187824
+      }
+    }
+  ],
+  "fallback_rate": 0.0,
+  "prepare_ms": 6.4009602568918265,
+  "means": {
+    "optimizer": {
+      "spend": 29547.4358974359,
+      "fill": 0.5988149006791023,
+      "contribution": 160441.64102564103,
+      "seconds": 0.001771161538318922
+    },
+    "greedy": {
+      "spend": 29150,
+      "fill": 0.6002913668415097,
+      "contribution": 160526.2564102564,
+      "seconds": 0.00013194743578190892
+    },
+    "cover": {
+      "spend": 29094.871794871793,
+      "fill": 0.5944682929211514,
+      "contribution": 149772.3076923077,
+      "seconds": 0.0002422935906976748
+    }
+  },
+  "forecast": {
+    "wape": 0.5751929807318422,
+    "bias": 0.024089031094586155
+  },
+  "paired": {
+    "greedy": {
+      "mean": -84.61538461538461,
+      "median": 0.0,
+      "wins": 18,
+      "ties": 51,
+      "losses": 9,
+      "loss_seed": 22023,
+      "tie_seed": 22003
+    },
+    "cover": {
+      "mean": 10669.333333333334,
+      "median": 3810.0,
+      "wins": 52,
+      "ties": 6,
+      "losses": 20,
+      "loss_seed": 22001,
+      "tie_seed": 22003
+    }
+  }
+}

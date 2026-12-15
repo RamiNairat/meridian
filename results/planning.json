@@ -1,0 +1,29 @@
+{
+  "speed": {
+    "fresh": {
+      "n": 31,
+      "median_ms": 88.19580000272254,
+      "p95_ms": 142.33379999859608
+    },
+    "memoized": {
+      "n": 31,
+      "median_ms": 0.0007999988156370819,
+      "p95_ms": 0.0013500030036084354
+    }
+  },
+  "warehouse": {
+    "version": "416e646401de358d",
+    "run": "577f027fccff4b7b88a20a6be233f578",
+    "files": {
+      "daily.parquet": "94d1c0cc09aa02c67fcc4552f5830ade120f4c63ffb21f26ca80a730e141b373",
+      "products.parquet": "5f7f97f6c60a0c00d618ff6fe55c37e9fffe11a5d3a740fc749a3ed66ab76848",
+      "shipments.parquet": "a7896364266bb43ae1b4837d3f02ebed6e98c62ff00ce209922ae35a6be27b2f"
+    },
+    "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+    "rows": 65880,
+    "orders": 8616,
+    "units": 381219,
+    "seed": 416,
+    "seconds": 0.734186800000316
+  }
+}

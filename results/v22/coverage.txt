@@ -1,0 +1,31 @@
+Name                           Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------
+meridian\__init__.py               0      0      0      0   100%
+meridian\__main__.py              92     92     22      0     0%   3-150
+meridian\analytics.py            100      1     28      1    98%   51
+meridian\api.py                  147      7     24      4    94%   87, 89, 161-162, 176, 185, 223
+meridian\bench.py                 49     49     12      0     0%   3-110
+meridian\checks.py                36      3     10      1    91%   73-75
+meridian\data.py                 135      0     14      1    99%   138->exit
+meridian\evidence.py              81     11     34      5    84%   202, 204, 228, 231, 258-270
+meridian\experiment.py           137     17     40      6    86%   138, 146, 176, 219, 250->244, 280-297
+meridian\findings.py              60      0     22      0   100%
+meridian\forecast.py             111      2     28      2    97%   49, 103
+meridian\imports.py              134     10     36      8    89%   72, 75, 80, 83, 86, 121-123, 187, 247
+meridian\layers.py                26      2     14      2    90%   50, 52
+meridian\pipeline.py              60      4     10      4    89%   23, 29, 68, 83
+meridian\policy.py               309      2    116      2    99%   52, 140
+meridian\promotion.py             22      0      4      0   100%
+meridian\reliability.py          111      8     34      4    90%   163->171, 252, 275->282, 286-296
+meridian\replay.py                62      1      8      1    97%   124
+meridian\report.py                47     47     12      0     0%   3-119
+meridian\research.py             213     41     70      3    81%   93, 95, 331-412, 416-418
+meridian\review.py               190      5     76      6    96%   87->85, 154, 191, 283, 285, 322
+meridian\review_eval.py          154     62     48      3    56%   119, 124-221, 233, 271-292, 296
+meridian\review_input.py         182      9     70      6    94%   78, 90, 102, 136-137, 164, 194-195, 205
+meridian\review_web.py            93      2     28      2    97%   174, 176
+meridian\star.py                  27      2     10      2    89%   37, 50
+meridian\uci.py                   82     27     16      2    66%   47, 59, 96-152
+meridian\verify_forecasts.py     104     27     36      4    75%   15-40, 155, 169-178, 194-198
+--------------------------------------------------------------------------
+TOTAL                           2764    431    822     69    83%

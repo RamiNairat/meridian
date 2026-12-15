@@ -1,0 +1,30 @@
+No broken requirements found.
+npm warn deprecated eslint@9.39.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 171 packages in 6s
+
+> meridian-retail@2.0.0 lint
+> eslint src tests/*.mjs
+
+
+> meridian-retail@2.0.0 build
+> tsc --noEmit && vite build --configLoader runner
+
+vite v6.4.1 building for production...
+transforming...
+✓ 2042 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                              0.55 kB │ gzip:   0.33 kB
+dist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2     10.25 kB
+dist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2      11.23 kB
+dist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2       18.75 kB
+dist/assets/inter-greek-wght-normal-CkhJZR-_.woff2          19.00 kB
+dist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB
+dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.26 kB
+dist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.07 kB
+dist/assets/index-oB_dvUef.css                              19.84 kB │ gzip:   5.56 kB
+dist/assets/index-CWyuQhNt.js                              260.18 kB │ gzip:  81.00 kB
+dist/assets/charts-CzL4Myjm.js                             368.34 kB │ gzip: 109.34 kB
+✓ built in 3.17s
+All checks passed!

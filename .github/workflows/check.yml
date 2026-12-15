@@ -1,0 +1,37 @@
+name: Meridian
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      CHROME_CHANNEL: bundled
+      LOKY_MAX_CPU_COUNT: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: python -m pip install -r requirements.lock
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: python -m ruff check meridian tests launch.py
+      - run: python -m coverage run --branch --source=meridian -m pytest -q
+      - run: python -m coverage report --fail-under=75
+      - run: python -m meridian.pipeline
+      - run: python -m meridian star
+      - run: npx playwright install --with-deps chromium
+      - run: python tests/accept.py
+      - run: python tests/accept.py --public
+      - run: python tests/accept.py --fallback
+      - run: python tests/accept.py --review
+      - run: python tests/accept.py --review --public
+      - run: python tests/accept.py --review --fallback
+      - run: docker compose config --quiet
+      - run: docker build -t meridian:ci .

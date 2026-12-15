@@ -1,0 +1,571 @@
+.rvSwipe {
+  display: none;
+}
+.rvDates {
+  white-space: nowrap;
+}
+@media (max-width: 730px) {
+  .rvSwipe {
+    display: block;
+    margin: 0 14px 8px;
+  }
+}
+@media (max-width: 380px) {
+  .rvMetrics span {
+    display: block;
+    min-height: 36px;
+  }
+}
+.rvLaunch {
+  margin-left: auto;
+  color: #1742ad;
+  border-color: #c8d6fe;
+  background: #eff4ff;
+  font-weight: 650;
+}
+.rvLaunch[aria-current] {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+.rvLaunch + .env {
+  display: none;
+}
+.rv,
+.rvFiles,
+.rvScreen {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.rv {
+  max-width: 1320px;
+  margin: auto;
+  padding: 30px 0 56px;
+  overflow-wrap: anywhere;
+}
+.rvSpread,
+.rvButtons,
+.rvContext,
+.rvScenario,
+.rvScenario label,
+.rvMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.rvTop h1 {
+  margin-top: 6px;
+}
+.rv .eyebrow {
+  color: #2450b9;
+}
+.rvScenario {
+  color: #455773;
+  font-size: 13px;
+}
+.rvScenario label {
+  margin: 0;
+}
+.rvContext {
+  color: #fff;
+  background: #1b335d;
+  border-radius: 10px;
+  padding: 14px 22px;
+  font-size: 13px;
+  box-shadow: 0 2px 3px #1226510a;
+}
+.rvContext b {
+  font-weight: 620;
+}
+.rvSummary,
+.rvLines {
+  overflow: hidden;
+}
+.rvPad,
+.rvHeading {
+  padding: 20px 24px;
+}
+.rv h2 {
+  font-size: 19px;
+  margin: 0 0 5px;
+}
+.rv p {
+  color: #4d607a;
+  line-height: 1.55;
+}
+.rv .warning {
+  margin: 0;
+}
+.rvMetrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 0 24px 20px;
+  gap: 15px;
+}
+.rvMetrics > div {
+  border-left: 1px solid var(--line);
+  padding-left: 22px;
+}
+.rvMetrics > div:first-child {
+  border: none;
+  padding-left: 0;
+}
+.rvMetrics span {
+  font-size: 12px;
+  color: #50617c;
+  font-weight: 550;
+}
+.rvMetrics strong {
+  font-size: clamp(20px, 1.9vw, 27px);
+  letter-spacing: -0.8px;
+  display: block;
+  font-weight: 640;
+}
+.rvMetrics > div:last-child strong {
+  color: #174cc8;
+}
+.rvScroll {
+  overflow: auto;
+}
+.rv th,
+.rv td {
+  padding: 10px 17px;
+}
+.rv th:first-child,
+.rv td:first-child {
+  padding-left: 24px;
+}
+.rv th:last-child,
+.rv td:last-child {
+  padding-right: 24px;
+}
+.rvPick {
+  color: #123f9c;
+  background: #eff5ff;
+}
+.rvPick svg {
+  vertical-align: middle;
+  margin-left: 6px;
+}
+.rvMeta {
+  padding: 12px 24px;
+  font-size: 12px;
+  color: #475d78;
+  justify-content: flex-start;
+  gap: 6px;
+}
+.rvMeta svg {
+  color: #137261;
+}
+.rvRow {
+  border-top: 1px solid #e6ebf3;
+}
+.rvLine {
+  display: grid;
+  grid-template-columns:
+    minmax(115px, 1fr) 64px 22px 86px minmax(110px, 1fr)
+    minmax(230px, 4.4fr);
+  padding: 14px 24px;
+  align-items: center;
+  gap: 16px;
+}
+.rvLine:not(:has(.rvArrow)) {
+  grid-template-columns: 1fr 0.7fr 1fr 4fr;
+}
+.rvLine strong {
+  font-size: 15px;
+  font-weight: 630;
+}
+.rvSku {
+  font-size: 16px;
+  text-align: left;
+  justify-content: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  border: 0;
+  padding: 0;
+  color: var(--blue);
+  font-weight: 650;
+}
+.rvSku span {
+  min-width: 0;
+}
+.rvSku[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.rvSku small {
+  margin-top: 4px;
+  font-weight: 480;
+}
+.rvArrow {
+  color: #677996;
+}
+.rvLess {
+  color: #086959;
+}
+.rvLine input {
+  width: 100%;
+  padding: 5px;
+}
+.rvWhy,
+.rvInspect,
+.rvHint {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.rvWhy small {
+  margin-top: 3px;
+}
+.rvRisk,
+.rvErrors p {
+  color: #914a00;
+}
+.rvHint,
+.rvInspect {
+  padding: 12px 24px;
+  background: #f3f7ff;
+}
+.rvInspect p + p {
+  margin-top: 4px;
+}
+.rvPad summary {
+  cursor: pointer;
+  color: #2049b2;
+  font-weight: 620;
+}
+.rvPad[open] summary {
+  margin-bottom: 12px;
+}
+.rvNotes {
+  display: grid;
+  gap: 10px;
+}
+.rvPad form,
+.rvFile {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.rvPad form {
+  max-width: 700px;
+  margin-top: 12px;
+}
+.rvPad input:not([type="checkbox"]),
+.rvPad select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+.rvFields,
+.rvChecks,
+.rvFileGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+  margin: 20px 0 12px;
+}
+.rvFields {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.rvFile {
+  background: #fafbfd;
+  border: 1px solid #dde5ef;
+  border-radius: 10px;
+  padding: 16px;
+  align-content: start;
+  gap: 5px;
+}
+.rvFile select {
+  max-width: 50%;
+}
+.rvFile input {
+  font-size: 12px;
+}
+.rvFile .rvScroll {
+  max-height: 175px;
+}
+.rvFile td,
+.rvFile th {
+  font-size: 12px;
+  padding: 8px;
+}
+.rvFile details {
+  margin: 8px 0;
+}
+.rvFile label {
+  gap: 4px;
+}
+.rvChecks label {
+  display: flex;
+  gap: 10px;
+  align-items: start;
+  cursor: pointer;
+  line-height: 1.5;
+  font-size: 13px;
+}
+.rvChecks input {
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  flex: none;
+  margin: 1px 0;
+  accent-color: var(--blue);
+}
+.rvErrors,
+.rvPad > .warning,
+.rvPad > .rvScroll,
+.rvPad > button {
+  margin-top: 15px;
+}
+.rvMeta {
+  flex-wrap: nowrap;
+}
+.rvContext {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.rvPaper {
+  display: none;
+}
+@media (max-width: 1180px) {
+  .bar {
+    gap: 16px;
+  }
+  nav {
+    gap: 10px;
+  }
+  nav svg {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .rvLine {
+    gap: 8px;
+    padding-inline: 15px;
+  }
+  .rvMetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rvMetrics > div:nth-child(3) {
+    border: none;
+    padding-left: 0;
+  }
+  .rvFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 920px) {
+  .bar {
+    position: relative;
+    flex-direction: column;
+    align-items: start;
+    height: auto;
+    padding-top: 14px;
+    gap: 9px;
+  }
+  .rvSwipe {
+    display: none;
+  }
+  .rvDates {
+    white-space: nowrap;
+  }
+  @media (max-width: 730px) {
+    .rvSwipe {
+      display: block;
+      margin: 0 14px 8px;
+    }
+  }
+  @media (max-width: 380px) {
+    .rvMetrics span {
+      display: block;
+      min-height: 36px;
+    }
+  }
+  .rvLaunch {
+    position: absolute;
+    right: 16px;
+    top: 10px;
+    padding: 6px 10px;
+    min-height: 32px;
+    font-size: 12px;
+  }
+  nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  nav button {
+    padding-block: 9px;
+  }
+}
+@media (max-width: 730px) {
+  .rv {
+    padding-top: 21px;
+    gap: 12px;
+  }
+  .rv h1 {
+    font-size: 25px;
+  }
+  .rvButtons {
+    gap: 6px;
+    justify-content: start;
+  }
+  .rv button:not(.rvSku) {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .rv .link {
+    padding: 0 !important;
+  }
+  .rvHeading,
+  .rvPad {
+    padding: 16px;
+  }
+  .rvMetrics {
+    padding: 0 16px 15px;
+    gap: 13px;
+  }
+  .rvMetrics > div {
+    padding-left: 12px;
+  }
+  .rvMetrics small {
+    font-size: 11px;
+  }
+  .rvContext {
+    padding: 12px 15px;
+    gap: 6px 12px;
+    font-size: 12px;
+  }
+  .rvScenario label,
+  .rvScenario select {
+    width: 100%;
+  }
+  .rvScenario label {
+    gap: 4px;
+  }
+  .rvLine {
+    grid-template-columns: minmax(56px, 1fr) 40px 14px minmax(58px, 1fr) minmax(
+        70px,
+        1.3fr
+      );
+    gap: 6px;
+    padding: 15px 12px;
+  }
+  .rvLine:not(:has(.rvArrow)) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .rvLine strong,
+  .rvSku {
+    font-size: 13px;
+  }
+  .rvLine small {
+    font-size: 11px;
+  }
+  .rvSku {
+    gap: 2px;
+  }
+  .rvWhy {
+    grid-column: 1/-1;
+    padding-top: 5px;
+  }
+  .rvLine input {
+    font-size: 13px;
+  }
+  .rvChecks,
+  .rvFields,
+  .rvFileGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rv th,
+  .rv td,
+  .rv td:first-child,
+  .rv th:first-child {
+    padding: 9px;
+  }
+  .rvMeta {
+    padding: 12px;
+  }
+  .rvFile {
+    padding: 12px;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  html:has(.rv) {
+    background: white;
+  }
+  .rvPaper h1 {
+    border-top: 4pt solid #204fcf;
+    padding-top: 12pt;
+  }
+  .rvPaper p.rvPrintImpact {
+    margin: 12pt 0;
+    font-size: 10pt;
+    font-weight: 620;
+    color: #153e9c;
+  }
+  .rvPaper > table td:nth-child(7) {
+    font-weight: 700;
+  }
+  body:has(.rv) {
+    background: white;
+  }
+  body:has(.rv) .top,
+  .rv > *:not(.rvPaper) {
+    display: none !important;
+  }
+  .rv,
+  .rvPaper,
+  main:has(.rv) {
+    display: block;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+  }
+  .rvPaper,
+  .rvPaper p,
+  .rvPaper td,
+  .rvPaper th {
+    color: #14213c;
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+  .rvPaper h1 {
+    font-size: 17pt;
+  }
+  .rvPaper h2 {
+    font-size: 13pt;
+    margin-top: 10pt;
+  }
+  .rvPaper table {
+    table-layout: fixed;
+    white-space: normal;
+    margin: 10pt 0;
+  }
+  .rvPaper table th,
+  .rvPaper table td,
+  .rvPaper table th:first-child,
+  .rvPaper table td:first-child,
+  .rvPaper table th:last-child,
+  .rvPaper table td:last-child {
+    padding: 4pt 2pt;
+    position: static;
+  }
+  .rvPaper > table :is(th, td):last-child {
+    width: 44%;
+    text-align: left;
+  }
+  .rvPaper .rvScroll {
+    overflow: visible;
+  }
+  .rvPaper .rvNotes {
+    margin-top: 10pt;
+    gap: 4pt;
+  }
+}

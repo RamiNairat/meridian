@@ -1,0 +1,18 @@
+{
+  "version": "c21de796a2d7d5e4",
+  "run": "7aac433dda8e4335ba1a047f93f11998",
+  "files": {
+    "daily.parquet": "f23318ceef6269103f845326c643dc5c05e559628aa02e7004b7bd1dc4faaf18",
+    "products.parquet": "e8257849f7c6c423248f8d6ad8c87346ed6c0c390abf4599ea4a39ca6455325b",
+    "shipments.parquet": "23a912c99c28f751b5cf81f6f628579cf3ef494214c693efd532f22564d17377"
+  },
+  "hash": "37886038cf5c4c9ae6cf52f1d6e079c757296de716895495bcb00f05a3060524",
+  "rows": 1010160,
+  "orders": 132266,
+  "units": 5853719,
+  "seed": 416,
+  "seconds": 3.28067700000247,
+  "stores": 46,
+  "skus": 40,
+  "days": 549
+}

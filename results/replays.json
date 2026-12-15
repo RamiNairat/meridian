@@ -1,0 +1,417 @@
+[
+  {
+    "start": "2025-07-07",
+    "end": "2025-08-03",
+    "demand": 20349,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2
+    },
+    "rule": {
+      "fill": 0.5456779202909234,
+      "lost": 9245,
+      "spend": 5996672,
+      "ending": 667,
+      "pipeline": 374,
+      "reserve": 216655,
+      "contribution": 6203201,
+      "sensitive": 6115313,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1499374,
+          "status": "Cover rule",
+          "units": 1910
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1499250,
+          "status": "Cover rule",
+          "units": 1584
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499668,
+          "status": "Cover rule",
+          "units": 1792
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1498380,
+          "status": "Cover rule",
+          "units": 1774
+        }
+      ]
+    },
+    "optimized": {
+      "fill": 0.5633200648680525,
+      "lost": 8886,
+      "spend": 5999866,
+      "ending": 434,
+      "pipeline": 484,
+      "reserve": 210969,
+      "contribution": 7063444,
+      "sensitive": 6987342,
+      "weeks": [
+        {
+          "date": "2025-07-07",
+          "spend": 1500000,
+          "status": "Optimal",
+          "units": 1704
+        },
+        {
+          "date": "2025-07-14",
+          "spend": 1499946,
+          "status": "Optimal",
+          "units": 1902
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499978,
+          "status": "Optimal",
+          "units": 1842
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499942,
+          "status": "Optimal",
+          "units": 1848
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-14",
+    "end": "2025-08-10",
+    "demand": 20231,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2
+    },
+    "rule": {
+      "fill": 0.5593396273046315,
+      "lost": 8915,
+      "spend": 5996974,
+      "ending": 709,
+      "pipeline": 398,
+      "reserve": 216433,
+      "contribution": 6289663,
+      "sensitive": 6197597,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1499008,
+          "status": "Cover rule",
+          "units": 1868
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499300,
+          "status": "Cover rule",
+          "units": 1598
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499684,
+          "status": "Cover rule",
+          "units": 1856
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1498982,
+          "status": "Cover rule",
+          "units": 1792
+        }
+      ]
+    },
+    "optimized": {
+      "fill": 0.5818792941525381,
+      "lost": 8459,
+      "spend": 5999922,
+      "ending": 419,
+      "pipeline": 418,
+      "reserve": 216161,
+      "contribution": 7166137,
+      "sensitive": 7084341,
+      "weeks": [
+        {
+          "date": "2025-07-14",
+          "spend": 1499998,
+          "status": "Optimal",
+          "units": 1742
+        },
+        {
+          "date": "2025-07-21",
+          "spend": 1499954,
+          "status": "Optimal",
+          "units": 1870
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499976,
+          "status": "Optimal",
+          "units": 1852
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499994,
+          "status": "Optimal",
+          "units": 1836
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-21",
+    "end": "2025-08-17",
+    "demand": 20450,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2
+    },
+    "rule": {
+      "fill": 0.5515892420537898,
+      "lost": 9170,
+      "spend": 5998286,
+      "ending": 616,
+      "pipeline": 322,
+      "reserve": 222632,
+      "contribution": 6270977,
+      "sensitive": 6184045,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1499030,
+          "status": "Cover rule",
+          "units": 1766
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499718,
+          "status": "Cover rule",
+          "units": 1658
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499722,
+          "status": "Cover rule",
+          "units": 1848
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499816,
+          "status": "Cover rule",
+          "units": 1622
+        }
+      ]
+    },
+    "optimized": {
+      "fill": 0.5742298288508557,
+      "lost": 8707,
+      "spend": 5999698,
+      "ending": 289,
+      "pipeline": 436,
+      "reserve": 225506,
+      "contribution": 7200122,
+      "sensitive": 7124824,
+      "weeks": [
+        {
+          "date": "2025-07-21",
+          "spend": 1499962,
+          "status": "Optimal",
+          "units": 1670
+        },
+        {
+          "date": "2025-07-28",
+          "spend": 1499866,
+          "status": "Optimal",
+          "units": 1840
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499980,
+          "status": "Optimal",
+          "units": 1818
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499890,
+          "status": "Optimal",
+          "units": 1816
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-07-28",
+    "end": "2025-08-24",
+    "demand": 20694,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2
+    },
+    "rule": {
+      "fill": 0.5459553493766309,
+      "lost": 9396,
+      "spend": 5996420,
+      "ending": 633,
+      "pipeline": 326,
+      "reserve": 229920,
+      "contribution": 6299942,
+      "sensitive": 6212662,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1498378,
+          "status": "Cover rule",
+          "units": 1866
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499962,
+          "status": "Cover rule",
+          "units": 1654
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498838,
+          "status": "Cover rule",
+          "units": 1726
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499242,
+          "status": "Cover rule",
+          "units": 1804
+        }
+      ]
+    },
+    "optimized": {
+      "fill": 0.561128829612448,
+      "lost": 9082,
+      "spend": 5999970,
+      "ending": 381,
+      "pipeline": 440,
+      "reserve": 223341,
+      "contribution": 7129720,
+      "sensitive": 7053912,
+      "weeks": [
+        {
+          "date": "2025-07-28",
+          "spend": 1499986,
+          "status": "Optimal",
+          "units": 1716
+        },
+        {
+          "date": "2025-08-04",
+          "spend": 1499998,
+          "status": "Optimal",
+          "units": 1844
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499996,
+          "status": "Optimal",
+          "units": 1798
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499990,
+          "status": "Optimal",
+          "units": 1868
+        }
+      ]
+    }
+  },
+  {
+    "start": "2025-08-04",
+    "end": "2025-08-31",
+    "demand": 20840,
+    "params": {
+      "budget": 1500000,
+      "delay": 0,
+      "service": 0.9,
+      "holding": 2
+    },
+    "rule": {
+      "fill": 0.5347408829174665,
+      "lost": 9696,
+      "spend": 5995590,
+      "ending": 629,
+      "pipeline": 338,
+      "reserve": 231842,
+      "contribution": 6178900,
+      "sensitive": 6091524,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1499442,
+          "status": "Cover rule",
+          "units": 1704
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1498342,
+          "status": "Cover rule",
+          "units": 1740
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1498644,
+          "status": "Cover rule",
+          "units": 1754
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499162,
+          "status": "Cover rule",
+          "units": 1740
+        }
+      ]
+    },
+    "optimized": {
+      "fill": 0.556957773512476,
+      "lost": 9233,
+      "spend": 5999774,
+      "ending": 342,
+      "pipeline": 458,
+      "reserve": 230670,
+      "contribution": 7114358,
+      "sensitive": 7038006,
+      "weeks": [
+        {
+          "date": "2025-08-04",
+          "spend": 1499892,
+          "status": "Optimal",
+          "units": 1684
+        },
+        {
+          "date": "2025-08-11",
+          "spend": 1499980,
+          "status": "Optimal",
+          "units": 1810
+        },
+        {
+          "date": "2025-08-18",
+          "spend": 1499974,
+          "status": "Optimal",
+          "units": 1868
+        },
+        {
+          "date": "2025-08-25",
+          "spend": 1499928,
+          "status": "Optimal",
+          "units": 1872
+        }
+      ]
+    }
+  }
+]

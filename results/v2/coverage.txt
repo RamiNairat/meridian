@@ -1,0 +1,24 @@
+Name                     Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------
+meridian\__init__.py         0      0      0      0   100%
+meridian\__main__.py        92     92     22      0     0%   3-150
+meridian\analytics.py       93      1     24      1    98%   43
+meridian\api.py            142      7     22      4    93%   78, 80, 150-151, 165, 174, 212
+meridian\bench.py           48     48     12      0     0%   3-104
+meridian\checks.py          36      3     10      1    91%   73-75
+meridian\data.py           135      0     14      1    99%   138->exit
+meridian\evidence.py        73      3     28      3    94%   212, 234, 262
+meridian\experiment.py      81     25     20      5    66%   62, 63->exit, 70, 93, 99-126, 130-137
+meridian\forecast.py       111      2     28      2    97%   49, 103
+meridian\imports.py        134     10     36      8    89%   72, 75, 80, 83, 86, 121-123, 187, 247
+meridian\layers.py          26      2     14      2    90%   50, 52
+meridian\pipeline.py        60      4     10      4    89%   23, 29, 68, 83
+meridian\policy.py         197      5     70      6    96%   49, 137, 146, 191, 283
+meridian\promotion.py       22      0      4      0   100%
+meridian\replay.py          60      1      8      1    97%   105
+meridian\report.py          46     46     12      0     0%   3-115
+meridian\research.py       213     41     70      3    81%   93, 95, 331-412, 416-418
+meridian\star.py            27      2     10      2    89%   37, 50
+meridian\uci.py             82     27     16      2    66%   47, 59, 96-152
+--------------------------------------------------------------------
+TOTAL                     1678    319    430     45    80%

@@ -1,0 +1,7 @@
+meridian:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('MERIDIAN_STAR') }}/../reporting.duckdb"
+      threads: 2

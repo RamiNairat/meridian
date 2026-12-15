@@ -1,0 +1,14 @@
+DEFINE
+    MEASURE FactSales[Net Sales CAD] = DIVIDE(SUM(FactSales[revenue]), 100)
+    MEASURE FactSales[Margin CAD] = DIVIDE(SUM(FactSales[margin]), 100)
+    MEASURE FactSales[Net Units] = SUM(FactSales[units])
+    MEASURE FactSales[Return Rate] = DIVIDE(SUM(FactSales[returned]), SUM(FactSales[sold]))
+    MEASURE FactSales[Margin Rate] = DIVIDE(SUM(FactSales[margin]), SUM(FactSales[revenue]))
+EVALUATE
+    ROW(
+        "Net Sales CAD", [Net Sales CAD],
+        "Margin CAD", [Margin CAD],
+        "Net Units", [Net Units],
+        "Return Rate", [Return Rate],
+        "Margin Rate", [Margin Rate]
+    )

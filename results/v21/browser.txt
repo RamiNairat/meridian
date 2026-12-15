@@ -1,0 +1,12 @@
+Chrome private
+HTTP startup seconds 1.907
+first interactive ms 2722
+reconciled 77 1699948 14 changed
+PASS · orders, holding comparison, export, replay, UCI, imports, overview, ABC-XYZ, forecast & policy labs, responsiveness, axe and console
+Chrome fallback
+HTTP startup seconds 1.897
+PASS · zero deadline, unproven order, frontier and replay, mobile axe
+Chrome public
+HTTP startup seconds 1.898
+INFO:     {"event": "http", "route": "/api/import", "method": "POST", "status": 403, "ms": 1.12}
+PASS · read-only UI, import refused, no private history, planning and overview

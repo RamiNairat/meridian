@@ -1,0 +1,38 @@
+{
+  "version": "196b40541557af2e",
+  "quality": {
+    "tests": {
+      "stock_and_receipts": 0,
+      "item_domain": 0,
+      "unique_assortment": 0,
+      "daily_domain": 0,
+      "calendar": 0
+    },
+    "source_rows": 65880,
+    "net_cents": 544077129,
+    "returns": 5321,
+    "steps": [
+      "staging.sql",
+      "warehouse.sql",
+      "marts.sql"
+    ],
+    "lineage": {
+      "products.parquet": "dim_item",
+      "daily.parquet": "fact_day",
+      "shipments.parquet": "fact_order"
+    }
+  },
+  "sql_hash": "e10945e09e0d007b24983e086c0a37116a378e834444aa4c68d4e095b414d706",
+  "run": "9856b196ea31486990de29ec2d554cc7",
+  "files": {
+    "daily.parquet": "94d1c0cc09aa02c67fcc4552f5830ade120f4c63ffb21f26ca80a730e141b373",
+    "products.parquet": "5f7f97f6c60a0c00d618ff6fe55c37e9fffe11a5d3a740fc749a3ed66ab76848",
+    "shipments.parquet": "a7896364266bb43ae1b4837d3f02ebed6e98c62ff00ce209922ae35a6be27b2f"
+  },
+  "hash": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+  "rows": 65880,
+  "orders": 8616,
+  "units": 381219,
+  "seed": 416,
+  "seconds": 0.19865149998804554
+}

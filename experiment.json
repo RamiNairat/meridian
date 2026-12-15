@@ -1,0 +1,28 @@
+{
+  "seed_start": 93200,
+  "repetitions": 1,
+  "budget": [
+    1100000,
+    1900000
+  ],
+  "delay": [
+    0,
+    4
+  ],
+  "volatility": [
+    0,
+    0.6
+  ],
+  "holding": [
+    2,
+    6
+  ],
+  "service": [
+    0.8,
+    0.95
+  ],
+  "stock_ratio": [
+    0.45,
+    1
+  ]
+}

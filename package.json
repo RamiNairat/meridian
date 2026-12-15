@@ -1,0 +1,32 @@
+{
+  "name": "meridian-retail",
+  "private": true,
+  "version": "2.2.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build --configLoader runner",
+    "dev": "vite --configLoader runner",
+    "e2e": "node tests/journey.mjs",
+    "lint": "eslint src tests/*.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.8",
+    "lucide-react": "0.555.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "recharts": "3.5.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.0",
+    "@eslint/js": "9.39.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.1",
+    "globals": "16.5.0",
+    "playwright": "1.56.1",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.48.1",
+    "vite": "6.4.1"
+  }
+}

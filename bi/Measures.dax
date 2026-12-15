@@ -1,0 +1,37 @@
+DEFINE
+    MEASURE FactSales[Net Revenue CAD] = DIVIDE(SUM(FactSales[revenue]), 100)
+    MEASURE FactSales[Gross Margin CAD] = DIVIDE(SUM(FactSales[margin]), 100)
+    MEASURE FactSales[Gross Margin %] = DIVIDE([Gross Margin CAD], [Net Revenue CAD])
+    MEASURE FactSales[COGS CAD] = DIVIDE(SUM(FactSales[cogs]), 100)
+    MEASURE FactSales[Net Units] = SUM(FactSales[units])
+    MEASURE FactSales[Gross Units] = SUM(FactSales[sold])
+    MEASURE FactSales[Return Rate] = DIVIDE(SUM(FactSales[returned]), [Gross Units])
+    MEASURE FactSales[Net Revenue YTD] = TOTALYTD([Net Revenue CAD], DimDate[day])
+    MEASURE FactSales[Net Revenue LY] = CALCULATE([Net Revenue CAD], SAMEPERIODLASTYEAR(DimDate[day]))
+    MEASURE FactSales[Net Revenue YoY %] = DIVIDE([Net Revenue CAD] - [Net Revenue LY], [Net Revenue LY])
+    MEASURE FactSales[Prior Period CAD] =
+        VAR FirstDay = MIN(DimDate[day])
+        VAR DaysSelected = DATEDIFF(FirstDay, MAX(DimDate[day]), DAY) + 1
+        VAR PrevDays = FILTER(ALL(DimDate), DimDate[day] >= FirstDay - DaysSelected && DimDate[day] < FirstDay)
+        RETURN IF(COUNTROWS(PrevDays) = DaysSelected && COUNTROWS(VALUES(DimDate[day])) = DaysSelected, CALCULATE([Net Revenue CAD], PrevDays))
+    MEASURE FactSales[Period Change %] = DIVIDE([Net Revenue CAD] - [Prior Period CAD], [Prior Period CAD])
+    MEASURE FactStock[Daily Value CAD] = DIVIDE(SUM(FactStock[investment]), 100)
+    MEASURE FactStock[Closing Investment CAD] = CALCULATE([Daily Value CAD], LASTDATE(DimDate[day]))
+    MEASURE FactStock[Mean Inventory CAD] = AVERAGEX(VALUES(DimDate[day]), [Daily Value CAD])
+    MEASURE FactStock[Period Turns] = DIVIDE([COGS CAD], [Mean Inventory CAD])
+    MEASURE FactStock[Depletion Frequency] = DIVIDE(SUM(FactStock[exhausted]), SUM(FactStock[active]))
+    MEASURE FactDelivery[Received Lines] = COUNTROWS(FactDelivery)
+    MEASURE FactDelivery[On Time %] = DIVIDE(SUM(FactDelivery[punctual]), [Received Lines])
+    MEASURE FactForecast[Scored Days] = COUNTROWS(FactForecast)
+    MEASURE FactForecast[WAPE] = DIVIDE(SUM(FactForecast[absolute_error]), SUM(FactForecast[actual]))
+    MEASURE FactForecast[Signed Bias] = DIVIDE(SUM(FactForecast[signed_error]), SUM(FactForecast[actual]))
+    MEASURE FactForecast[MAE] = AVERAGE(FactForecast[absolute_error])
+    MEASURE FactForecast[RMSE] = SQRT(AVERAGEX(FactForecast, FactForecast[signed_error] ^ 2))
+    MEASURE FactForecast[Coverage] = AVERAGE(FactForecast[covered])
+    MEASURE FactForecast[Interval Width] = AVERAGEX(FactForecast, FactForecast[upper80] - FactForecast[lower80])
+EVALUATE
+    CALCULATETABLE(
+        ROW("Revenue", [Net Revenue CAD], "Prior", [Prior Period CAD], "Units", [Net Units],
+            "Margin", [Gross Margin CAD], "Closing", [Closing Investment CAD], "WAPE", [WAPE]),
+        DATESBETWEEN(DimDate[day], DATE(2025,8,4), DATE(2025,8,31))
+    )

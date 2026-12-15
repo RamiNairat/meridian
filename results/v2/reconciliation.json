@@ -1,0 +1,146 @@
+{
+  "plans": [
+    {
+      "params": {
+        "budget": 1500000,
+        "delay": 0,
+        "service": 0.9,
+        "holding": 2,
+        "premium": 0
+      },
+      "run": "acad1acaf606eb58",
+      "walk": {
+        "contribution": 4009045.5491856216,
+        "lost": 1596.4239586817257,
+        "fill": 0.8073984289160637,
+        "unit_nights": 28466.33939686211,
+        "earned": 4065978.2279793457
+      },
+      "baseline": {
+        "contribution": 3004627.9352897145,
+        "lost": 3253.8937996473333,
+        "fill": 0.6074319390258534,
+        "unit_nights": 22572.18001083519,
+        "earned": 3049772.295311385
+      },
+      "summary": {
+        "spend": 1499938,
+        "remaining": 62,
+        "lost": 1596.42,
+        "fill": 0.8073984289160636,
+        "objective": 1004417.61,
+        "contribution": 4009045.55,
+        "units": 1806,
+        "lines": 72,
+        "risk": 0.6989583333333333
+      }
+    },
+    {
+      "params": {
+        "budget": 1500000,
+        "delay": 0,
+        "service": 0.9,
+        "holding": 4,
+        "premium": 0
+      },
+      "run": "5a1d028bee758964",
+      "walk": {
+        "contribution": 3952347.630118835,
+        "lost": 1609.6785800004277,
+        "fill": 0.80579931680288,
+        "unit_nights": 28335.11572950493,
+        "earned": 4065688.0930368546
+      },
+      "baseline": {
+        "contribution": 2959483.575268044,
+        "lost": 3253.8937996473333,
+        "fill": 0.6074319390258534,
+        "unit_nights": 22572.18001083519,
+        "earned": 3049772.295311385
+      },
+      "summary": {
+        "spend": 1499948,
+        "remaining": 52,
+        "lost": 1609.68,
+        "fill": 0.8057993168028799,
+        "objective": 992864.05,
+        "contribution": 3952347.63,
+        "units": 1784,
+        "lines": 72,
+        "risk": 0.7041666666666667
+      }
+    },
+    {
+      "params": {
+        "budget": 1500000,
+        "delay": 4,
+        "service": 0.9,
+        "holding": 2,
+        "premium": 0
+      },
+      "run": "3e607cebc37b0f91",
+      "walk": {
+        "contribution": 4079944.591530107,
+        "lost": 2291.1187747103836,
+        "fill": 0.7481817526164235,
+        "unit_nights": 28286.31534560674,
+        "earned": 4136517.2222213205
+      },
+      "baseline": {
+        "contribution": 3011619.655050263,
+        "lost": 4052.83982639584,
+        "fill": 0.5545499285001633,
+        "unit_nights": 22580.96716668173,
+        "earned": 3056781.5893836264
+      },
+      "summary": {
+        "spend": 1499968,
+        "remaining": 32,
+        "lost": 2291.12,
+        "fill": 0.7481817526164237,
+        "objective": 1068324.94,
+        "contribution": 4079944.59,
+        "units": 1874,
+        "lines": 72,
+        "risk": 0.7559027777777777
+      }
+    },
+    {
+      "params": {
+        "budget": 1700000,
+        "delay": 4,
+        "service": 0.9,
+        "holding": 2,
+        "premium": 0
+      },
+      "run": "a91338b825ad88d5",
+      "walk": {
+        "contribution": 4174950.0461343103,
+        "lost": 2122.8720206408457,
+        "fill": 0.7666738549052377,
+        "unit_nights": 28710.483496043063,
+        "earned": 4232371.013126397
+      },
+      "baseline": {
+        "contribution": 3011619.655050263,
+        "lost": 4052.83982639584,
+        "fill": 0.5545499285001633,
+        "unit_nights": 22580.96716668173,
+        "earned": 3056781.5893836264
+      },
+      "summary": {
+        "spend": 1699948,
+        "remaining": 52,
+        "lost": 2122.87,
+        "fill": 0.7666738549052378,
+        "objective": 1163330.39,
+        "contribution": 4174950.05,
+        "units": 2058,
+        "lines": 77,
+        "risk": 0.7447916666666666
+      }
+    }
+  ],
+  "correct_CAD": -566.9791906678677,
+  "old_CAD": -115.53559999999939
+}

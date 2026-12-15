@@ -1,0 +1,7 @@
+{
+ "name":"Meridian",
+ "dataColors":["#204FCF","#935109","#152643","#677DA5","#7A50AE","#A96C27"],
+ "background":"#FFFFFF","foreground":"#152643","tableAccent":"#204FCF",
+ "good":"#204FCF","neutral":"#58677F","bad":"#894904",
+ "textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":14,"color":"#152643"},"label":{"fontFace":"Segoe UI","fontSize":10,"color":"#172845"}}
+}

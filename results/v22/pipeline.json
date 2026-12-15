@@ -1,0 +1,28 @@
+{
+  "id": "20261215T073805877075Z-f38606d1",
+  "status": "success",
+  "steps": [
+    {
+      "stage": "ingest and transform",
+      "seconds": 1.0267
+    },
+    {
+      "stage": "validate",
+      "seconds": 0.0021
+    },
+    {
+      "stage": "forecast",
+      "seconds": 5.2905
+    },
+    {
+      "stage": "report and reconcile",
+      "seconds": 0.85
+    }
+  ],
+  "stage": "report and reconcile",
+  "snapshot": "196b40541557af2e",
+  "dataset": "bd75c9a756b08f3d13f273104043b8c41af0b35e769c7b50077dfe4d0b4a2b58",
+  "model": "d3279332999d",
+  "research": "ccd009939f4fd069",
+  "rows": 65880
+}

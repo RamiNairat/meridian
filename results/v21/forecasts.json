@@ -1,0 +1,33 @@
+{
+  "uci": {
+    "dataset": "uci",
+    "version": "ccd009939f4fd069",
+    "metric_checks": 686,
+    "paths_checked": 1500,
+    "global_wape": 0.8168928742778649,
+    "v1_selected_wape": 0.8674015070411466,
+    "median_wape": 0.7810964117270424,
+    "median_bias": -0.4098062025989954,
+    "actual": 110889,
+    "median_units": 65446.0,
+    "n": 2800,
+    "top_n": 28,
+    "top_actual": 20978,
+    "top_forecast": 3224.0,
+    "underforecast": 1261
+  },
+  "demo": {
+    "dataset": "demo",
+    "version": "ccd009939f4fd069",
+    "metric_checks": 686,
+    "paths_checked": 1755,
+    "global_wape": 0.35305983575148997
+  },
+  "fresh": {
+    "dataset": "fresh",
+    "version": "ccd009939f4fd069",
+    "metric_checks": 686,
+    "paths_checked": 1755,
+    "global_wape": 0.3596256903807395
+  }
+}

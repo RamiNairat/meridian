@@ -1,0 +1,9 @@
+[0m16:38:14  1 of 5 START sql table model main.daily_performance ............................ [RUN]
+[0m16:38:14  1 of 5 OK created sql table model main.daily_performance ....................... [[32mOK[0m in 0.39s]
+[0m16:38:15  2 of 5 PASS grain .............................................................. [[32mPASS[0m in 0.14s]
+[0m16:38:15  3 of 5 START sql table model main.monthly_stores ............................... [RUN]
+[0m16:38:15  3 of 5 OK created sql table model main.monthly_stores .......................... [[32mOK[0m in 0.12s]
+[0m16:38:15  4 of 5 PASS limits ............................................................. [[32mPASS[0m in 0.07s]
+[0m16:38:15  5 of 5 PASS reconcile .......................................................... [[32mPASS[0m in 0.07s]
+[0m16:38:15  Finished running 2 table models, 3 data tests in 0 hours 0 minutes and 1.61 seconds (1.61s).
+[0m16:38:15  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5

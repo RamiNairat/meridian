@@ -1,0 +1,7 @@
+HTTP startup seconds 1.874
+first interactive ms 2236
+reconciled 77 1699948 14 changed
+PASS · orders, holding comparison, export, replay, UCI, imports, overview, ABC-XYZ, forecast & policy labs, responsiveness, axe and console
+HTTP startup seconds 1.867
+INFO:     {"event": "http", "route": "/api/import", "method": "POST", "status": 403, "ms": 0.96}
+PASS · read-only UI, import refused, no private history, planning and overview

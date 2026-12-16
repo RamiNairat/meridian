@@ -7,7 +7,8 @@ permissions:
   contents: read
 jobs:
   browsers:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'Preview: https://meridian-')
+    if: >-
+      github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'Preview: https://meridian-')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:

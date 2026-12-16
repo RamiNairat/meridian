@@ -47,3 +47,5 @@ test-results/
 htmlcov/
 coverage.xml
 dbt/dbt_packages/
+
+.vercel/

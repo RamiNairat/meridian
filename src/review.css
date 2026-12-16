@@ -1,3 +1,66 @@
+.rvSource {
+  color: #204bb5;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px;
+}
+.rvSource:hover {
+  text-decoration: underline;
+}
+.rvHint,
+.rvBudget {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.rvHint {
+  background: #eaf0ff;
+  border-radius: 9px;
+  padding: 10px 16px;
+  justify-content: space-between;
+  color: #1b365f;
+  font-size: 13px;
+}
+.rvHint button {
+  flex-shrink: 0;
+  color: #204bb5;
+  background: transparent;
+  border-color: transparent;
+}
+.rvBudget input {
+  width: 105px;
+}
+.rvProvenance {
+  color: #485c7c;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .rvHint {
+    align-items: flex-start;
+    padding: 12px;
+    gap: 4px;
+  }
+  .rvHint button {
+    padding: 4px;
+  }
+  .rvBudget {
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .rvBudget label {
+    flex: 1;
+  }
+  .rvBudget input {
+    flex: 1;
+  }
+  .rvScenario label {
+    max-width: 100%;
+  }
+  .rvScenario select {
+    max-width: 100%;
+  }
+}
 .rvSwipe {
   display: none;
 }
@@ -567,5 +630,40 @@
   .rvPaper .rvNotes {
     margin-top: 10pt;
     gap: 4pt;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .rv.rvHosted {
+    gap: 10px;
+    padding-top: 14px;
+  }
+  .rvHosted .rvScenario > span {
+    display: none;
+  }
+  .rvHosted .rvScenario label {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  .rvHosted .rvScenario select {
+    flex: 1;
+    max-width: calc(100% - 75px);
+  }
+  .rvHosted .rvHint {
+    padding: 9px 11px;
+  }
+  .rvHosted .rvContext {
+    padding: 10px 14px;
+    gap: 6px;
+  }
+  .rvHosted .rvTop {
+    gap: 6px;
+  }
+  .rvHosted .rvHeading {
+    padding: 14px;
+  }
+  .rvHosted .rvMetrics {
+    padding-bottom: 12px;
   }
 }

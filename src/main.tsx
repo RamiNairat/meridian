@@ -62,8 +62,23 @@ function saved(): Saved[] {
     return [];
   }
 }
+const hosted = import.meta.env.MODE === "hosted";
+const routes = [
+  "plan",
+  "replay",
+  "models",
+  "data",
+  "overview",
+  "forecasts",
+  "policy",
+  "review",
+];
+function activeTab() {
+  const i = routes.indexOf(location.hash.slice(1));
+  return i >= 0 ? i : hosted ? 7 : 0;
+}
 function App() {
-  const [tab, go] = useState(location.hash === "#review" ? 7 : 0),
+  const [tab, go] = useState(activeTab),
     [p, setPlan] = useState<Plan>(),
     [prior, compare] = useState<Plan>();
   const [busy, wait] = useState(true),
@@ -96,7 +111,7 @@ function App() {
     }
   }
   useEffect(() => {
-    const sync = () => go(location.hash === "#review" ? 7 : 0);
+    const sync = () => go(activeTab());
     window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
   }, []);
@@ -159,7 +174,8 @@ function App() {
                   key={t}
                   aria-current={tab === i ? "page" : undefined}
                   onClick={() => {
-                    if (tab === 7)
+                    if (hosted) location.hash = routes[i];
+                    else if (tab === 7)
                       history.replaceState(
                         null,
                         "",
@@ -311,6 +327,7 @@ function App() {
                 p={p}
                 apply={(premium) => {
                   apply({ ...p.params, premium });
+                  if (hosted) location.hash = "plan";
                   go(0);
                 }}
               />

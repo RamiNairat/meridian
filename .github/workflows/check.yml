@@ -22,7 +22,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
-      - run: python -m ruff check meridian tests launch.py
+      - run: python -m ruff check meridian api tests launch.py
       - run: python -m coverage run --branch --source=meridian -m pytest -q
       - run: python -m coverage report --fail-under=75
       - run: python -m meridian.pipeline
@@ -34,5 +34,6 @@ jobs:
       - run: python tests/accept.py --review
       - run: python tests/accept.py --review --public
       - run: python tests/accept.py --review --fallback
+      - run: npm run build -- --mode hosted
       - run: docker compose config --quiet
       - run: docker build -t meridian:ci .

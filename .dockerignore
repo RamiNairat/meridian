@@ -1,4 +1,6 @@
 **
+!public/
+!public/**
 !src/
 !src/**
 !meridian/

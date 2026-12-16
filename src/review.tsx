@@ -5,7 +5,11 @@ import { LoadFiles } from "./reviewFiles";
 import { ReviewResult } from "./reviewResult";
 import { Template, Result, Local, send } from "./reviewData";
 
+import opening from "./opening.json";
+const hosted = import.meta.env.MODE === "hosted";
 export function Review() {
+  const [hint, showHint] = useState(hosted);
+  const [amount, setAmount] = useState("360.00");
   const [template, setTemplate] = useState<Template>(),
     [mode, choose] = useState<"example" | "private" | "empty">("example");
   const [r, set] = useState<Result>(),
@@ -27,6 +31,7 @@ export function Review() {
     fresh((n) => n + 1);
     start(Date.now());
     cash("360.00");
+    setAmount("360.00");
     delivery(true);
     if (next === "example") void calculate({ budget: "360.00", receipt: true });
   }
@@ -55,6 +60,10 @@ export function Review() {
   }
   useEffect(() => {
     const ctl = new AbortController();
+    if (hosted) {
+      set(opening as Result);
+      return () => active.current?.abort();
+    }
     api<Template>("review/templates", undefined, ctl.signal)
       .then((t) => {
         if (!ctl.signal.aborted) setTemplate(t);
@@ -74,7 +83,7 @@ export function Review() {
   }, []);
   const local = mode === "private";
   return (
-    <div className="rv" key={session}>
+    <div className={hosted ? "rv rvHosted" : "rv"} key={session}>
       <div className="rvSpread rvTop">
         <div>
           <div className="eyebrow">
@@ -83,12 +92,24 @@ export function Review() {
               ? "Private · Local session"
               : mode === "empty"
                 ? "No active source"
-                : "Worked example · Synthetic"}{" "}
+                : hosted
+                  ? "Live demo · Synthetic data"
+                  : "Worked example · Synthetic"}{" "}
             · CAD
           </div>
           <h1>Review an order</h1>
         </div>
         <div className="rvButtons">
+          {hosted && (
+            <a
+              className="rvSource"
+              href="https://github.com/RamiNairat/meridian"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub ↗
+            </a>
+          )}
           {template && !template.readonly && !local && (
             <button onClick={() => clear("private")}>
               <FileUp />
@@ -107,6 +128,17 @@ export function Review() {
           )}
         </div>
       </div>
+      {hint && mode === "example" && (
+        <aside className="rvHint">
+          <span>
+            <b>Would you reorder B?</b> Inspect the 12 units due tomorrow, then
+            try the scenario without that delivery.
+          </span>
+          <button type="button" onClick={() => showHint(false)}>
+            Got it
+          </button>
+        </aside>
+      )}
       {mode === "empty" && (
         <div role="status" className="panel rvPad">
           Session cleared. Choose a source to begin.
@@ -115,19 +147,28 @@ export function Review() {
       {mode === "example" && (
         <div className="rvScenario">
           <span>
-            56 days in stock · Constant daily sales of 2, 1 and 1 units for A, B
-            and C. {template?.readonly ? "Synthetic inputs only." : ""}
+            {hosted
+              ? "56 days of sales · A sells 2 units daily, B and C sell 1 each."
+              : "56 days in stock · Constant daily sales of 2, 1 and 1 units for A, B and C."}{" "}
+            {template?.readonly ? "Synthetic inputs only." : ""}
           </span>
           <label>
             Scenario
             <select
-              value={receipt ? budget : "none"}
+              value={
+                receipt && ["360.00", "240.00"].includes(budget)
+                  ? budget
+                  : !receipt && budget === "360.00"
+                    ? "none"
+                    : "custom"
+              }
               onChange={(e) => {
                 const option = e.target.value;
                 const next = {
                   budget: option === "none" ? "360.00" : option,
                   receipt: option !== "none",
                 };
+                setAmount(next.budget);
                 cash(next.budget);
                 delivery(next.receipt);
                 calculate(next);
@@ -136,8 +177,43 @@ export function Review() {
               <option value="360.00">CAD 360 · B receipt due</option>
               <option value="240.00">CAD 240 · B receipt due</option>
               <option value="none">CAD 360 · No deliveries confirmed</option>
+              {hosted &&
+                !(
+                  (receipt && ["360.00", "240.00"].includes(budget)) ||
+                  (!receipt && budget === "360.00")
+                ) && (
+                  <option value="custom" disabled>
+                    CAD {budget} · {receipt ? "B receipt due" : "No delivery"}
+                  </option>
+                )}
             </select>
           </label>
+          {hosted && (
+            <form
+              className="rvBudget"
+              onSubmit={(e) => {
+                e.preventDefault();
+                const value = Number(amount).toFixed(2);
+                cash(value);
+                calculate({ budget: value, receipt });
+              }}
+            >
+              <label>
+                Budget (CAD)
+                <input
+                  type="number"
+                  inputMode="decimal"
+                  required
+                  min="0"
+                  max="1000000"
+                  step="0.01"
+                  value={amount}
+                  onChange={(e) => setAmount(e.target.value)}
+                />
+              </label>
+              <button disabled={busy}>Apply</button>
+            </form>
+          )}
         </div>
       )}
       {busy && (
@@ -148,6 +224,11 @@ export function Review() {
       {error && (
         <Warning>
           {error}{" "}
+          {hosted && mode === "example" && (
+            <button onClick={() => calculate({ budget, receipt })}>
+              Retry
+            </button>
+          )}
           {payload.current && (
             <button onClick={() => calculate(payload.current!)}>Retry</button>
           )}
@@ -161,6 +242,11 @@ export function Review() {
             calculate(v);
           }}
         />
+      )}
+      {hosted && r?.run === opening.run && (
+        <small className="rvProvenance">
+          Precomputed opening order · Edits recalculate live.
+        </small>
       )}
       {r && (
         <ReviewResult

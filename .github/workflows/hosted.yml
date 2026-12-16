@@ -1,0 +1,39 @@
+name: Hosted demo
+on:
+  workflow_dispatch:
+  push:
+    branches: ['deploy/**']
+permissions:
+  contents: read
+jobs:
+  browsers:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'Preview: https://meridian-')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select the production site or an explicit Meridian preview
+        run: |
+          origin=https://meridian-rami.vercel.app
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            origin=$(git log -1 --format='%(trailers:key=Preview,valueonly)' | xargs)
+            [[ "$origin" =~ ^https://meridian-[a-z0-9]+-raminairats-projects\.vercel\.app$ ]] || exit 1
+          fi
+          echo "MERIDIAN_URL=$origin" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: node tests/hosted.mjs
+        env:
+          SHOTS: hosted
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hosted-checks
+          path: hosted/
+          retention-days: 7

@@ -1,5 +1,7 @@
 # Meridian
 
+[**Live demo ↗**](https://meridian-rami.vercel.app/) · [Order plan](https://meridian-rami.vercel.app/#plan) · [Forecast lab](https://meridian-rami.vercel.app/#forecasts)
+
 **Retail intelligence and inventory optimization for purchasing decisions under uncertainty.**
 
 A buyer has CAD 360 to spend. Which packs should they add, keep or drop once deliveries already on the way are counted? Meridian checks a draft purchase order against stock, demand and cash, then shows the trade-offs for each line.
@@ -22,6 +24,14 @@ In this **synthetic example**, product B has four units on hand and 12 due tomor
 The recommendation commits **CAD 48 less cash** and raises **projected contribution by CAD 73.08**. Contribution measures sales margin less nightly holding costs. Unsold goods retain their landed value. Greedy finds the same order. These figures illustrate inventory arithmetic and provide no evidence of realized customer savings.
 
 Try the CAD 240 scenario to see how Meridian handles an over-budget draft. Then remove the incoming delivery and inspect B again. [Worked calculation](docs/VALIDATION-V22.md) · [Phone view](docs/review/phone.png)
+
+## Public demonstration
+
+Open the [order review](https://meridian-rami.vercel.app/) with no sign-in. Inspect B, select **No deliveries confirmed**, or enter a different budget. **Reset example** restores the original basket. All changes are hypothetical.
+
+Vercel serves the React client and a read-only Python function. The initial three-line review is a checked export of the Python calculation. Changes, including custom budgets and unit edits, run on the server. The 120-line retail simulation uses the original DuckDB warehouse, forecasting and pack solver. A cold function can take several seconds to initialize. The published UK sales benchmarks remain separate from the simulated retailer.
+
+Private uploads, local run history, pilot records and warehouse publishing require the workstation version. Hosted scenarios stay in the tab unless you save an order plan in this browser or download a file. The demo has no account or shared buyer workspace. See [hosting, verification and release steps](docs/HOSTING.md).
 
 ## Quick start
 

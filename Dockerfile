@@ -3,6 +3,7 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm ci --no-audit --no-fund
 COPY src ./src
+COPY public ./public
 COPY index.html tsconfig.json vite.config.js ./
 RUN npm run build
 

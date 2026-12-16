@@ -7,13 +7,13 @@
 .rvSource:hover {
   text-decoration: underline;
 }
-.rvHint,
+.rvGuide,
 .rvBudget {
   display: flex;
   gap: 10px;
   align-items: center;
 }
-.rvHint {
+.rvGuide {
   background: #eaf0ff;
   border-radius: 9px;
   padding: 10px 16px;
@@ -21,7 +21,7 @@
   color: #1b365f;
   font-size: 13px;
 }
-.rvHint button {
+.rvGuide button {
   flex-shrink: 0;
   color: #204bb5;
   background: transparent;
@@ -35,12 +35,12 @@
   font-size: 12px;
 }
 @media (max-width: 600px) {
-  .rvHint {
+  .rvGuide {
     align-items: flex-start;
     padding: 12px;
     gap: 4px;
   }
-  .rvHint button {
+  .rvGuide button {
     padding: 4px;
   }
   .rvBudget {
@@ -259,7 +259,8 @@
 .rvSku[aria-expanded="true"] svg {
   transform: rotate(180deg);
 }
-.rvSku small {
+.rvPackSize {
+  padding-left: 24px;
   margin-top: 4px;
   font-weight: 480;
 }
@@ -527,6 +528,9 @@
   .rvLine small {
     font-size: 11px;
   }
+  .rvPackSize {
+    padding-left: 18px;
+  }
   .rvSku {
     gap: 2px;
   }
@@ -650,7 +654,7 @@
     flex: 1;
     max-width: calc(100% - 75px);
   }
-  .rvHosted .rvHint {
+  .rvHosted .rvGuide {
     padding: 9px 11px;
   }
   .rvHosted .rvContext {

@@ -12,7 +12,9 @@ export function Review() {
   const [amount, setAmount] = useState("360.00");
   const [template, setTemplate] = useState<Template>(),
     [mode, choose] = useState<"example" | "private" | "empty">("example");
-  const [r, set] = useState<Result>(),
+  const [r, set] = useState<Result | undefined>(
+      hosted ? (opening as Result) : undefined,
+    ),
     [error, fail] = useState(""),
     [busy, wait] = useState(false);
   const [budget, cash] = useState("360.00"),
@@ -61,7 +63,6 @@ export function Review() {
   useEffect(() => {
     const ctl = new AbortController();
     if (hosted) {
-      set(opening as Result);
       return () => active.current?.abort();
     }
     api<Template>("review/templates", undefined, ctl.signal)
@@ -129,7 +130,7 @@ export function Review() {
         </div>
       </div>
       {hint && mode === "example" && (
-        <aside className="rvHint">
+        <aside className="rvGuide">
           <span>
             <b>Would you reorder B?</b> Inspect the 12 units due tomorrow, then
             try the scenario without that delivery.

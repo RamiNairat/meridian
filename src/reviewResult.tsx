@@ -549,19 +549,22 @@ export function ReviewResult({
             return (
               <div className="rvRow" key={row.sku}>
                 <div className="rvLine">
-                  <button
-                    className="rvSku"
-                    type="button"
-                    aria-expanded={open === row.sku}
-                    aria-label={"Inspect " + row.sku}
-                    onClick={() => expand(open === row.sku ? "" : row.sku)}
-                  >
-                    <ChevronDown />
-                    <span>
-                      {row.sku}
-                      <small>{row.pack} per pack</small>
-                    </span>
-                  </button>
+                  <div>
+                    <button
+                      className="rvSku"
+                      type="button"
+                      aria-expanded={open === row.sku}
+                      aria-label={"Inspect " + row.sku}
+                      aria-describedby={"pack-" + i}
+                      onClick={() => expand(open === row.sku ? "" : row.sku)}
+                    >
+                      <ChevronDown />
+                      <span>{row.sku}</span>
+                    </button>
+                    <small className="rvPackSize" id={"pack-" + i}>
+                      {row.pack} per pack
+                    </small>
+                  </div>
                   <div>
                     <small>Draft</small>
                     <strong>{row.draft ?? "—"}</strong>
